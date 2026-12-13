@@ -1,228 +1,320 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover beautiful products at Lumina Ethiopia.">
-  <title>Lumina | Elegance in Every Choice</title>
-
+  <meta name="theme-color" content="#f6f2eb">
+  <meta name="description" content="Discover considered fashion, beauty, technology and home essentials at Lumina — a curated marketplace for every part of life.">
+  <title>LUMINA — A World of Beautiful Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    :root {
+      --paper: #f6f2eb;
+      --paper-deep: #eee7dc;
+      --ink: #24231f;
+      --muted: #77736b;
+      --gold: #a88755;
+      --line: rgba(36,35,31,.14);
+      --white: #fffdf9;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+      --wrap: 1240px;
     }
-
-    body {
-      font-family: Georgia, serif;
-      background: #faf8f3;
-      color: #24211d;
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    .announcement { padding: 10px 18px; text-align: center; background: var(--ink); color: #f4eadb; font-size: 10px; letter-spacing: .19em; text-transform: uppercase; }
+    .site-header { position: sticky; top: 0; z-index: 20; background: rgba(246,242,235,.94); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+    .header-inner { width: min(var(--wrap), calc(100% - 56px)); margin: auto; min-height: 82px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; }
+    .brand { font: 600 26px var(--serif); letter-spacing: .25em; }
+    .brand span { color: var(--gold); }
+    .main-nav { display: flex; gap: 30px; align-items: center; }
+    .main-nav a, .header-actions button { font-size: 10px; letter-spacing: .15em; text-transform: uppercase; }
+    .main-nav a { color: #514e47; transition: color .2s; }
+    .main-nav a:hover { color: var(--gold); }
+    .header-actions { justify-self: end; display: flex; align-items: center; gap: 20px; }
+    .icon-button { border: 0; background: transparent; color: var(--ink); padding: 8px 0; display: inline-flex; gap: 8px; align-items: center; }
+    .bag-count { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 50%; background: var(--ink); color: white; font-size: 10px; letter-spacing: 0; }
+    .menu-toggle { display: none; border: 0; background: transparent; font-size: 22px; }
+    .search-panel { display: none; border-top: 1px solid var(--line); padding: 14px max(28px, calc((100% - var(--wrap))/2)); }
+    .search-panel.open { display: block; }
+    .search-panel input { width: 100%; border: 0; outline: 0; background: transparent; padding: 12px 0; font: 20px var(--serif); color: var(--ink); }
+    .hero { min-height: 620px; position: relative; display: flex; align-items: center; overflow: hidden; background: #d7cbb9; }
+    .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(27,25,22,.70) 0%, rgba(27,25,22,.36) 46%, rgba(27,25,22,.04) 100%), url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=2200&q=88") center 42%/cover; }
+    .hero-content { position: relative; width: min(var(--wrap), calc(100% - 56px)); margin: auto; padding: 100px 0; color: #fffaf2; }
+    .eyebrow { margin: 0 0 22px; color: #e2c99f; font-size: 10px; letter-spacing: .27em; text-transform: uppercase; }
+    .hero h1 { max-width: 700px; margin: 0; font: 400 clamp(48px, 7vw, 88px)/1.04 var(--serif); letter-spacing: -.035em; }
+    .hero-copy { max-width: 440px; margin: 25px 0 34px; color: rgba(255,250,242,.82); font-size: 14px; line-height: 1.9; }
+    .button { display: inline-flex; justify-content: center; align-items: center; gap: 18px; padding: 16px 23px; background: var(--white); color: var(--ink); border: 1px solid var(--white); font-size: 10px; letter-spacing: .17em; text-transform: uppercase; transition: .2s; }
+    .button:hover { background: transparent; color: white; }
+    .button.dark { background: var(--ink); color: white; border-color: var(--ink); }
+    .button.dark:hover { background: transparent; color: var(--ink); }
+    .hero-note { position: absolute; right: max(28px, calc((100% - var(--wrap))/2)); bottom: 35px; color: rgba(255,250,242,.8); font-size: 9px; letter-spacing: .2em; text-transform: uppercase; writing-mode: vertical-rl; }
+    .trust-strip { display: grid; grid-template-columns: repeat(3,1fr); border-bottom: 1px solid var(--line); background: var(--white); }
+    .trust-item { padding: 22px 12px; text-align: center; border-right: 1px solid var(--line); color: #625d54; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; }
+    .trust-item:last-child { border: 0; }
+    .trust-item span { color: var(--gold); margin-right: 9px; }
+    .section { width: min(var(--wrap), calc(100% - 56px)); margin: auto; padding: 100px 0; }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 35px; }
+    .section-kicker { margin: 0 0 12px; color: var(--gold); font-size: 10px; letter-spacing: .22em; text-transform: uppercase; }
+    h2 { margin: 0; font: 400 clamp(34px, 4vw, 48px)/1.15 var(--serif); letter-spacing: -.025em; }
+    .section-intro { max-width: 390px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+    .text-link { padding-bottom: 7px; border-bottom: 1px solid var(--gold); color: var(--ink); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
+    .category-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+    .category-card { min-height: 330px; position: relative; overflow: hidden; background: var(--paper-deep); }
+    .category-card img { width: 100%; height: 100%; min-height: 330px; object-fit: cover; display: block; transition: transform .7s cubic-bezier(.2,.7,.2,1); filter: saturate(.78); }
+    .category-card:hover img { transform: scale(1.055); }
+    .category-card::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent,rgba(0,0,0,.62)); pointer-events: none; }
+    .category-info { position: absolute; z-index: 1; left: 25px; right: 25px; bottom: 24px; color: white; }
+    .category-info h3 { margin: 0 0 7px; font: 400 27px var(--serif); }
+    .category-info p { margin: 0; color: rgba(255,255,255,.8); font-size: 11px; }
+    .category-arrow { position: absolute; right: 0; bottom: 0; font-size: 20px; }
+    .feature-band { display: grid; grid-template-columns: 1fr 1fr; min-height: 470px; background: #e8dfd1; }
+    .feature-image { min-height: 420px; background: url("https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=1200&q=85") center/cover; }
+    .feature-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 70px clamp(35px,7vw,100px); }
+    .feature-copy h2 { max-width: 440px; margin-bottom: 20px; }
+    .feature-copy p:not(.section-kicker) { max-width: 410px; color: #6f685e; font-size: 13px; line-height: 1.9; margin: 0 0 28px; }
+    .products { background: var(--white); }
+    .products-inner { width: min(var(--wrap), calc(100% - 56px)); margin: auto; padding: 96px 0; }
+    .product-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; }
+    .product-card { min-width: 0; }
+    .product-image { position: relative; aspect-ratio: 4/5; overflow: hidden; background: var(--paper-deep); }
+    .product-image img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s; }
+    .product-card:hover .product-image img { transform: scale(1.045); }
+    .product-tag { position: absolute; top: 13px; left: 13px; padding: 7px 9px; background: rgba(255,253,249,.92); color: #665b4a; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
+    .quick-add { position: absolute; left: 12px; right: 12px; bottom: 12px; width: calc(100% - 24px); border: 0; padding: 12px; background: rgba(255,253,249,.94); color: var(--ink); font-size: 9px; letter-spacing: .15em; text-transform: uppercase; opacity: 0; transform: translateY(8px); transition: .2s; }
+    .product-card:hover .quick-add, .quick-add:focus { opacity: 1; transform: translateY(0); }
+    .product-meta { padding: 15px 2px 0; }
+    .product-meta h3 { margin: 0 0 7px; font: 400 17px var(--serif); }
+    .product-meta p { margin: 0; color: var(--muted); font-size: 11px; }
+    .price { display: block; margin-top: 9px; color: var(--ink); font-size: 12px; }
+    .price-note { color: var(--muted); font-size: 10px; margin-top: 18px; }
+    .newsletter { padding: 80px 28px; background: #e8dfd1; text-align: center; }
+    .newsletter h2 { margin-bottom: 14px; }
+    .newsletter p { color: #71695e; font-size: 13px; line-height: 1.8; }
+    .newsletter-form { display: flex; max-width: 470px; margin: 27px auto 0; border-bottom: 1px solid #8e806c; }
+    .newsletter-form input { flex: 1; min-width: 0; padding: 14px 4px; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 12px; }
+    .newsletter-form button { border: 0; background: transparent; color: var(--ink); font-size: 10px; letter-spacing: .15em; text-transform: uppercase; }
+    footer { padding: 60px 0 24px; background: #25241f; color: #f5eee3; }
+    .footer-inner { width: min(var(--wrap), calc(100% - 56px)); margin: auto; display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 35px; }
+    .footer-brand { font: 500 25px var(--serif); letter-spacing: .22em; }
+    .footer-brand span { color: #c4a477; }
+    .footer-about { max-width: 270px; color: #b9b2a7; font-size: 12px; line-height: 1.9; }
+    .footer-col h4 { margin: 4px 0 18px; color: #c4a477; font-size: 9px; letter-spacing: .18em; text-transform: uppercase; }
+    .footer-col a { display: block; margin: 0 0 12px; color: #d4cec4; font-size: 11px; }
+    .footer-bottom { width: min(var(--wrap), calc(100% - 56px)); margin: 45px auto 0; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.15); display: flex; justify-content: space-between; gap: 20px; color: #aaa397; font-size: 10px; }
+    .toast { position: fixed; z-index: 40; right: 22px; bottom: 22px; padding: 14px 18px; background: var(--ink); color: white; font-size: 12px; opacity: 0; transform: translateY(10px); pointer-events: none; transition: .25s; }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    @media (max-width: 850px) {
+      .header-inner { grid-template-columns: 1fr auto auto; }
+      .main-nav { gap: 16px; }
+      .main-nav a { font-size: 9px; }
+      .category-card, .category-card img { min-height: 270px; }
+      .product-grid { grid-template-columns: repeat(2,1fr); row-gap: 30px; }
+      .footer-inner { grid-template-columns: 1.4fr 1fr 1fr; }
+      .footer-col:last-child { display: none; }
     }
-
-    header {
-      background: #fffdf9;
-      padding: 24px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #e9dfcc;
+    @media (max-width: 620px) {
+      .announcement { font-size: 8px; letter-spacing: .12em; }
+      .header-inner { width: calc(100% - 34px); min-height: 70px; grid-template-columns: auto 1fr auto; gap: 12px; }
+      .brand { font-size: 21px; letter-spacing: .2em; }
+      .menu-toggle { display: block; order: -1; }
+      .main-nav { display: none; position: absolute; top: 70px; left: 0; right: 0; padding: 20px 24px 24px; background: var(--paper); border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; gap: 19px; }
+      .main-nav.open { display: flex; }
+      .header-actions { gap: 14px; }
+      .header-actions .action-label { display: none; }
+      .hero { min-height: 570px; }
+      .hero::before { background: linear-gradient(90deg,rgba(27,25,22,.68),rgba(27,25,22,.22)),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85") 58% center/cover; }
+      .hero-content, .section, .products-inner, .footer-inner, .footer-bottom { width: calc(100% - 38px); }
+      .hero-content { padding: 90px 0; }
+      .hero h1 { font-size: clamp(46px, 13vw, 67px); }
+      .hero-note { display: none; }
+      .trust-item { padding: 17px 6px; font-size: 8px; letter-spacing: .07em; line-height: 1.5; }
+      .trust-item span { display: block; margin: 0 0 4px; }
+      .section, .products-inner { padding: 70px 0; }
+      .section-heading { display: block; }
+      .section-intro { margin-top: 15px; }
+      .section-heading .text-link { display: inline-block; margin-top: 20px; }
+      .category-grid { grid-template-columns: repeat(2,1fr); gap: 10px; }
+      .category-card, .category-card img { min-height: 230px; }
+      .category-info { left: 14px; right: 14px; bottom: 15px; }
+      .category-info h3 { font-size: 20px; }
+      .category-info p { font-size: 9px; }
+      .feature-band { grid-template-columns: 1fr; }
+      .feature-image { min-height: 300px; }
+      .feature-copy { padding: 52px 24px 58px; }
+      .product-grid { gap: 22px 12px; }
+      .product-meta h3 { font-size: 15px; }
+      .quick-add { opacity: 1; transform: none; padding: 10px 5px; font-size: 8px; }
+      .newsletter { padding: 65px 20px; }
+      .footer-inner { grid-template-columns: 1fr 1fr; gap: 30px 20px; }
+      .footer-inner > div:first-child { grid-column: 1 / -1; }
+      .footer-col:last-child { display: block; }
+      .footer-bottom { flex-direction: column; margin-top: 30px; }
     }
-
-    .logo {
-      font-size: 30px;
-      letter-spacing: 7px;
-      color: #a27c3e;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: #29251f;
-      margin-left: 22px;
-      font-family: Arial, sans-serif;
-      font-size: 13px;
-    }
-
-    .hero {
-      text-align: center;
-      padding: 110px 20px;
-      background: #eee7da;
-    }
-
-    .hero p {
-      color: #96733f;
-      letter-spacing: 5px;
-      font-size: 12px;
-      margin-bottom: 25px;
-    }
-
-    .hero h1 {
-      font-size: clamp(38px, 7vw, 68px);
-      font-weight: normal;
-      margin-bottom: 20px;
-    }
-
-    .hero .description {
-      color: #686157;
-      letter-spacing: 1px;
-      margin-bottom: 35px;
-    }
-
-    .shop-button {
-      display: inline-block;
-      background: #29251f;
-      color: white;
-      padding: 16px 35px;
-      text-decoration: none;
-      font-family: Arial, sans-serif;
-      letter-spacing: 2px;
-      font-size: 12px;
-    }
-
-    .categories {
-      padding: 70px 7%;
-      text-align: center;
-    }
-
-    .categories h2 {
-      font-size: 34px;
-      font-weight: normal;
-      margin-bottom: 15px;
-    }
-
-    .categories .subtitle {
-      color: #827a6f;
-      margin-bottom: 40px;
-    }
-
-    .category-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .category {
-      background: #eee7da;
-      padding: 45px 15px;
-      border: 1px solid #e5dac8;
-    }
-
-    .category h3 {
-      font-size: 21px;
-      font-weight: normal;
-      margin-bottom: 10px;
-    }
-
-    .category p {
-      font-family: Arial, sans-serif;
-      font-size: 12px;
-      color: #766c5e;
-    }
-
-    footer {
-      background: #29251f;
-      color: #e8d9bb;
-      padding: 35px 20px;
-      text-align: center;
-      font-family: Arial, sans-serif;
-      font-size: 12px;
-      letter-spacing: 1px;
-    }
-
-    @media (max-width: 650px) {
-      header {
-        flex-direction: column;
-        gap: 20px;
-      }
-
-      nav a {
-        margin: 0 7px;
-        font-size: 11px;
-      }
-
-      .category-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        padding: 75px 15px;
-      }
-    }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
   </style>
 </head>
-
 <body>
-
-  <header>
-    <div class="logo">LUMINA</div>
-
-    <nav>
-      <a href="#">HOME</a>
-      <a href="#categories">COLLECTION</a>
-      <a href="#contact">CONTACT</a>
-    </nav>
+  <div class="announcement">A considered collection for every part of life <span aria-hidden="true">✦</span> Discover Lumina</div>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <a class="brand" href="#" aria-label="Lumina home">LUMI<span>NA</span></a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#">Home</a><a href="#categories">Departments</a><a href="#edit">The Edit</a><a href="#featured">Featured</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" aria-label="Open search"><span aria-hidden="true">⌕</span><span class="action-label">Search</span></button>
+        <button class="icon-button" aria-label="Shopping bag"><span class="action-label">Bag</span><span class="bag-count" id="bagCount">0</span></button>
+      </div>
+    </div>
+    <div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="What are you looking for?" aria-label="Search products"></div>
   </header>
 
-  <section class="hero">
-    <p>WELCOME TO LUMINA</p>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">The Lumina experience · Ethiopia</p>
+        <h1>A world of<br>beautiful finds.</h1>
+        <p class="hero-copy">Thoughtfully selected pieces for the way you live, dress and discover. Explore a marketplace where every detail feels considered.</p>
+        <a class="button" href="#categories">Explore the collection <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-note">Style · Living · Discovery</div>
+    </section>
 
-    <h1>Elegance in Every Choice.</h1>
-
-    <div class="description">
-      Discover a world of beauty, style and timeless elegance.
+    <div class="trust-strip" aria-label="Lumina values">
+      <div class="trust-item"><span>✦</span> Curated discoveries</div>
+      <div class="trust-item"><span>◇</span> A little something for everyone</div>
+      <div class="trust-item"><span>✧</span> Made for modern living</div>
     </div>
 
-    <a href="#categories" class="shop-button">
-      EXPLORE COLLECTION
-    </a>
-  </section>
-
-  <section class="categories" id="categories">
-    <h2>Discover Our Collection</h2>
-
-    <p class="subtitle">
-      Something beautiful for every lifestyle.
-    </p>
-
-    <div class="category-grid">
-
-      <div class="category">
-        <h3>Fashion</h3>
-        <p>Discover your personal style.</p>
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <div><p class="section-kicker">Find your something</p><h2>Explore the departments</h2></div>
+        <p class="section-intro">From everyday essentials to statement pieces, discover a thoughtful mix of style, technology and living.</p>
       </div>
-
-      <div class="category">
-        <h3>Shoes & Bags</h3>
-        <p>Style in every detail.</p>
+      <div class="category-grid">
+        <a class="category-card" href="#featured"><img loading="lazy" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=82" alt="Contemporary fashion collection"><div class="category-info"><h3>Fashion</h3><p>Pieces that express you <span class="category-arrow">↗</span></p></div></a>
+        <a class="category-card" href="#featured"><img loading="lazy" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=82" alt="Elegant handbag"><div class="category-info"><h3>Shoes &amp; Bags</h3><p>Finishing touches, beautifully found <span class="category-arrow">↗</span></p></div></a>
+        <a class="category-card" href="#featured"><img loading="lazy" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=82" alt="Beauty and skincare products"><div class="category-info"><h3>Beauty</h3><p>Everyday rituals, elevated <span class="category-arrow">↗</span></p></div></a>
+        <a class="category-card" href="#featured"><img loading="lazy" src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=900&q=82" alt="Modern technology accessories"><div class="category-info"><h3>Electronics</h3><p>Smart essentials for modern life <span class="category-arrow">↗</span></p></div></a>
+        <a class="category-card" href="#featured"><img loading="lazy" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=82" alt="Warm and elegant home interior"><div class="category-info"><h3>Home &amp; Living</h3><p>Make room for beautiful living <span class="category-arrow">↗</span></p></div></a>
+        <a class="category-card" href="#featured"><img loading="lazy" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=82" alt="Minimal jewellery accessories"><div class="category-info"><h3>Accessories</h3><p>The details make the difference <span class="category-arrow">↗</span></p></div></a>
       </div>
+    </section>
 
-      <div class="category">
-        <h3>Beauty</h3>
-        <p>Celebrate your beauty.</p>
+    <section class="feature-band" id="edit">
+      <div class="feature-image" role="img" aria-label="A curated edit of modern everyday style"></div>
+      <div class="feature-copy">
+        <p class="section-kicker">The Lumina point of view</p>
+        <h2>Everyday, with a little more intention.</h2>
+        <p>We believe the things you choose should feel just right. Explore a growing mix of pieces selected to bring ease, character and inspiration to your everyday.</p>
+        <a class="button dark" href="#featured">Discover the edit <span aria-hidden="true">→</span></a>
       </div>
+    </section>
 
-      <div class="category">
-        <h3>Electronics</h3>
-        <p>Technology meets lifestyle.</p>
+    <section class="products" id="featured">
+      <div class="products-inner">
+        <div class="section-heading">
+          <div><p class="section-kicker">A few things we love</p><h2>Featured discoveries</h2></div>
+          <p class="section-intro">A first look at the kind of finds you can discover at Lumina.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-search="everyday tote bag shoes bags">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=82" alt="Minimal everyday tote bag"><span class="product-tag">Style edit</span><button class="quick-add" data-product="Everyday Tote">Add to bag +</button></div>
+            <div class="product-meta"><h3>Everyday Tote</h3><p>Shoes &amp; Bags</p><span class="price">Price coming soon</span></div>
+          </article>
+          <article class="product-card" data-search="ceramic home living vase">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=82" alt="Handcrafted ceramic homeware"><span class="product-tag">For the home</span><button class="quick-add" data-product="Ceramic Form">Add to bag +</button></div>
+            <div class="product-meta"><h3>Ceramic Form</h3><p>Home &amp; Living</p><span class="price">Price coming soon</span></div>
+          </article>
+          <article class="product-card" data-search="beauty skincare essentials">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=82" alt="Skincare essentials"><span class="product-tag">Daily ritual</span><button class="quick-add" data-product="The Daily Ritual">Add to bag +</button></div>
+            <div class="product-meta"><h3>The Daily Ritual</h3><p>Beauty</p><span class="price">Price coming soon</span></div>
+          </article>
+          <article class="product-card" data-search="watch accessories modern">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=82" alt="Minimal wristwatch"><span class="product-tag">Considered detail</span><button class="quick-add" data-product="Classic Timepiece">Add to bag +</button></div>
+            <div class="product-meta"><h3>Classic Timepiece</h3><p>Accessories</p><span class="price">Price coming soon</span></div>
+          </article>
+        </div>
+        <p class="price-note">Preview items only — product availability and pricing will be added when the catalogue is connected.</p>
       </div>
+    </section>
 
-      <div class="category">
-        <h3>Home & Living</h3>
-        <p>Make every space special.</p>
-      </div>
-
-      <div class="category">
-        <h3>Accessories</h3>
-        <p>The perfect finishing touch.</p>
-      </div>
-
-    </div>
-  </section>
+    <section class="newsletter">
+      <p class="section-kicker">Stay in the know</p>
+      <h2>A little note from Lumina.</h2>
+      <p>Be first to hear about new arrivals, thoughtful finds and store updates.</p>
+      <form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button type="submit">Sign me up →</button></form>
+    </section>
+  </main>
 
   <footer id="contact">
-    LUMINA — ELEGANCE IN EVERY CHOICE.
-    <p style="margin-top:12px;">Ethiopia</p>
+    <div class="footer-inner">
+      <div><div class="footer-brand">LUMI<span>NA</span></div><p class="footer-about">A world of beautiful finds. Discover a considered mix of fashion, beauty, technology and pieces for living.</p></div>
+      <div class="footer-col"><h4>Explore</h4><a href="#categories">Departments</a><a href="#edit">The Lumina Edit</a><a href="#featured">Featured finds</a></div>
+      <div class="footer-col"><h4>Help</h4><a href="#contact">Contact us</a><a href="#contact">Delivery information</a><a href="#contact">Frequently asked questions</a></div>
+      <div class="footer-col"><h4>Follow along</h4><a href="#contact">Instagram</a><a href="#contact">Facebook</a><a href="#contact">TikTok</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> LUMINA. All rights reserved.</span><span>Made for discovery · Ethiopia</span></div>
   </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => {
+      const open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.textContent = open ? '×' : '☰';
+    });
+    mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = '☰';
+    }));
+
+    const searchToggle = document.getElementById('searchToggle');
+    const searchPanel = document.getElementById('searchPanel');
+    const searchInput = document.getElementById('searchInput');
+    searchToggle.addEventListener('click', () => {
+      searchPanel.classList.toggle('open');
+      if (searchPanel.classList.contains('open')) searchInput.focus();
+    });
+    searchInput.addEventListener('input', () => {
+      const query = searchInput.value.trim().toLowerCase();
+      document.querySelectorAll('.product-card').forEach(card => {
+        card.hidden = query && !(card.dataset.search + ' ' + card.innerText).toLowerCase().includes(query);
+      });
+      document.getElementById('featured').scrollIntoView({behavior:'smooth', block:'start'});
+    });
+
+    let bagCount = 0;
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
+    }
+    document.querySelectorAll('.quick-add').forEach(button => button.addEventListener('click', () => {
+      bagCount += 1;
+      document.getElementById('bagCount').textContent = bagCount;
+      showToast(button.dataset.product + ' added to your demo bag.');
+    }));
+    document.getElementById('newsletterForm').addEventListener('submit', event => {
+      event.preventDefault();
+      showToast('Thank you for your interest in Lumina.');
+      event.target.reset();
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
