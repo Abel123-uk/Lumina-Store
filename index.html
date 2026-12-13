@@ -8,6 +8,30 @@
 :root{--ink:#242321;--muted:#77736d;--paper:#f8f6f1;--white:#fff;--gold:#b89b6b;--line:#e8e3da;--dark:#282724}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input{font:inherit}button{cursor:pointer}.announcement{background:var(--dark);color:#f8f4ec;text-align:center;padding:10px;font-size:11px;letter-spacing:2px}.wrap{max-width:1240px;margin:auto;padding:0 28px}header{background:rgba(248,246,241,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.head{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:29px;letter-spacing:5px}.brand small{display:block;font:9px Arial;letter-spacing:4px;text-align:center;color:var(--muted);margin-top:3px}.nav{display:flex;gap:25px}.nav a{font-size:11px;letter-spacing:1.5px;text-decoration:none;color:var(--ink)}.actions{display:flex;align-items:center;gap:12px}.cart-btn{background:var(--dark);color:white;border:0;padding:12px 17px;font-size:11px;letter-spacing:1px}.cart-btn span{background:var(--gold);color:#fff;border-radius:20px;padding:3px 7px;margin-left:6px}.hero{padding:65px 0 55px;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.hero h1{font:clamp(42px,5vw,68px)/1.08 Georgia,serif;font-weight:400;margin:18px 0}.hero p{color:var(--muted);line-height:1.8;max-width:440px;font-size:14px}.hero img{width:100%;height:390px;object-fit:cover}.dark-link{display:inline-block;background:var(--dark);color:white;text-decoration:none;padding:15px 23px;margin-top:14px;font-size:10px;letter-spacing:2px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:22px 0}.section-head h2{font:36px Georgia,serif;font-weight:400;margin:8px 0}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.filters button{border:1px solid var(--line);background:transparent;padding:10px 15px;color:var(--muted);font-size:11px}.filters button.active{background:var(--dark);color:white;border-color:var(--dark)}.tools{display:flex;gap:10px;align-items:center}.search{border:1px solid var(--line);background:white;padding:12px 14px;min-width:220px;outline:none}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 18px;padding-bottom:65px}.product{background:white}.product img{width:100%;height:245px;object-fit:cover;background:#eee}.p-info{padding:15px}.category{font-size:9px;color:var(--gold);letter-spacing:2px;text-transform:uppercase}.product h3{font:19px Georgia,serif;font-weight:400;margin:9px 0}.price{font-size:13px;font-weight:bold}.add{width:100%;border:1px solid var(--dark);background:white;padding:12px;margin-top:13px;font-size:10px;letter-spacing:1.5px}.add:hover{background:var(--dark);color:white}.empty{grid-column:1/-1;text-align:center;padding:45px;color:var(--muted)}footer{background:var(--dark);color:#eee;padding:35px 0;text-align:center;font:10px Arial;letter-spacing:2px}
 .overlay{display:none;position:fixed;inset:0;background:#0008;z-index:10}.overlay.show{display:block}.drawer{position:fixed;right:0;top:0;height:100%;width:min(470px,100%);background:var(--paper);z-index:11;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column;box-shadow:-10px 0 35px #0002}.drawer.open{transform:translateX(0)}.drawer-head{padding:24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.drawer-head h2{font:30px Georgia,serif;font-weight:400;margin:0}.close{border:0;background:none;font-size:27px}.cart-items{padding:10px 24px;overflow:auto;flex:1}.cart-row{display:grid;grid-template-columns:76px 1fr auto;gap:13px;padding:17px 0;border-bottom:1px solid var(--line);align-items:center}.cart-row img{width:76px;height:86px;object-fit:cover}.cart-row h4{font:16px Georgia,serif;margin:0 0 7px}.cart-row small{color:var(--muted)}.qty{display:flex;align-items:center;gap:10px;margin-top:9px}.qty button{width:25px;height:25px;border:1px solid var(--line);background:white}.remove{border:0;background:none;color:#887b6b;font-size:11px;text-decoration:underline;margin-top:8px}.line-price{font-size:12px;white-space:nowrap}.cart-foot{padding:22px 24px;border-top:1px solid var(--line);background:white}.total-line{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px}.note{font-size:11px;color:var(--muted);line-height:1.5;margin:10px 0}.checkout{width:100%;background:var(--dark);color:white;border:0;padding:16px;letter-spacing:2px;font-size:11px}.cart-empty{text-align:center;color:var(--muted);padding:45px 10px;line-height:1.7}
+
+.checkout-modal{display:none;position:fixed;inset:0;background:#0009;z-index:20;overflow:auto;padding:28px 14px}
+.checkout-modal.show{display:block}.checkout-panel{max-width:900px;margin:20px auto;background:var(--paper);box-shadow:0 15px 55px #0003}
+.checkout-top{padding:22px 28px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.checkout-top h2{font:30px Georgia,serif;font-weight:400;margin:0}
+.checkout-body{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;padding:28px}
+.checkout-form h3,.order-summary h3{font:22px Georgia,serif;font-weight:400;margin:0 0 18px}
+.field{margin-bottom:14px}.field label{display:block;font-size:10px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.field input,.field textarea{width:100%;padding:12px;border:1px solid var(--line);background:#fff;outline:none;color:var(--ink)}
+.field textarea{min-height:78px;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:var(--gold)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.payment-options{display:grid;gap:9px;margin:10px 0 20px}
+.payment-option{display:flex;align-items:center;gap:10px;padding:13px;background:white;border:1px solid var(--line);font-size:13px}
+.payment-option input{accent-color:var(--gold)}
+.summary-box{background:white;padding:18px;height:max-content}
+.summary-item{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+.summary-total{display:flex;justify-content:space-between;padding-top:17px;font-size:15px}
+.place-order{width:100%;border:0;background:var(--dark);color:white;padding:16px;margin-top:18px;letter-spacing:1.8px;font-size:11px}
+.checkout-disclaimer{font-size:10px;color:var(--muted);line-height:1.6;margin-top:12px}
+.confirmation{display:none;padding:55px 28px;text-align:center}.confirmation.show{display:block}
+.confirmation h2{font:34px Georgia,serif;font-weight:400}.confirmation p{color:var(--muted);line-height:1.7}
+@media(max-width:700px){.checkout-body{grid-template-columns:1fr;padding:20px}.checkout-top{padding:18px 20px}.field-row{grid-template-columns:1fr}}
+
 @media(max-width:850px){.nav{display:none}.hero{grid-template-columns:1fr;padding-top:35px}.hero img{height:300px}.grid{grid-template-columns:repeat(2,1fr)}.head{height:70px}.tools{width:100%;margin-top:15px}.search{flex:1;min-width:0}.section-head{display:block}}@media(max-width:480px){.wrap{padding:0 16px}.grid{gap:12px}.product img{height:180px}.p-info{padding:11px}.product h3{font-size:16px}.brand{font-size:24px}.hero img{height:230px}}
 </style>
 </head>
@@ -20,6 +44,43 @@
 <div class="filters" id="filters"></div><div class="grid" id="products"></div></section>
 </main><footer id="about">LUMINA · ELEGANCE IN EVERY CHOICE · PRICES DISPLAYED IN ETHIOPIAN BIRR (ETB)</footer>
 <div class="overlay" id="overlay" onclick="closeCart()"></div><aside class="drawer" id="drawer" aria-label="Shopping cart"><div class="drawer-head"><h2>Your bag</h2><button class="close" onclick="closeCart()" aria-label="Close cart">×</button></div><div class="cart-items" id="cart-items"></div><div class="cart-foot"><div class="total-line"><span>Subtotal</span><strong id="subtotal">ETB 0</strong></div><p class="note">Delivery and any applicable fees are calculated separately. This is a demo cart; checkout and payment are not connected yet.</p><button class="checkout" onclick="demoCheckout()">CONTINUE TO CHECKOUT</button></div></aside>
+
+<div class="checkout-modal" id="checkout-modal">
+ <div class="checkout-panel">
+  <div class="checkout-top"><h2>Secure checkout</h2><button class="close" onclick="closeCheckout()" aria-label="Close checkout">×</button></div>
+  <div id="checkout-content">
+   <form id="checkout-form" onsubmit="submitOrder(event)">
+    <div class="checkout-body">
+     <section class="checkout-form">
+      <div class="eyebrow">YOUR DETAILS</div><h3>Delivery information</h3>
+      <div class="field"><label for="customer-name">Full name *</label><input id="customer-name" name="name" autocomplete="name" required maxlength="100" placeholder="Your full name"></div>
+      <div class="field-row">
+       <div class="field"><label for="customer-phone">Phone number *</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" required maxlength="25" placeholder="+251 ..."></div>
+       <div class="field"><label for="customer-city">City *</label><input id="customer-city" name="city" required maxlength="70" placeholder="e.g. Addis Ababa"></div>
+      </div>
+      <div class="field"><label for="customer-address">Delivery address *</label><textarea id="customer-address" name="address" required maxlength="350" placeholder="Area, street, building or delivery instructions"></textarea></div>
+      <div class="field"><label for="customer-note">Order note (optional)</label><textarea id="customer-note" name="note" maxlength="300" placeholder="Any additional delivery notes"></textarea></div>
+      <div class="eyebrow" style="margin:24px 0 10px">PAYMENT PREFERENCE</div>
+      <div class="payment-options">
+       <label class="payment-option"><input type="radio" name="payment" value="Cash on delivery" checked> Cash on delivery (demo)</label>
+       <label class="payment-option"><input type="radio" name="payment" value="Telebirr — setup required"> Telebirr (integration required)</label>
+       <label class="payment-option"><input type="radio" name="payment" value="Bank transfer — setup required"> Bank transfer (details to be provided)</label>
+      </div>
+      <button class="place-order" type="submit">PLACE DEMO ORDER</button>
+      <p class="checkout-disclaimer">Demo only: this form does not send your information, create a real order, or collect payment. Do not enter sensitive payment details.</p>
+     </section>
+     <aside class="order-summary"><h3>Order summary</h3><div class="summary-box" id="checkout-summary"></div></aside>
+    </div>
+   </form>
+  </div>
+  <div class="confirmation" id="order-confirmation">
+   <div class="eyebrow">THANK YOU</div><h2>Your demo order is ready.</h2>
+   <p id="confirmation-message">This is a preview only. No real order has been placed and no payment has been taken.</p>
+   <button class="place-order" onclick="finishDemoOrder()">CONTINUE SHOPPING</button>
+  </div>
+ </div>
+</div>
+
 <script>
 const products=[
 {id:1,name:"Linen Tailored Shirt",cat:"Fashion",price:2850,img:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=80"},
@@ -49,6 +110,32 @@ function updateCount(){document.getElementById("bag-count").textContent=Object.v
 function renderCart(){const entries=Object.entries(cart).filter(([id,qty])=>products.some(p=>p.id===Number(id))&&qty>0);const el=document.getElementById("cart-items");if(!entries.length){el.innerHTML='<div class="cart-empty">Your bag is currently empty.<br>Discover something beautiful in our collection.</div>';document.getElementById("subtotal").textContent=money(0);return}let total=0;el.innerHTML=entries.map(([id,qty])=>{const p=products.find(x=>x.id===Number(id));total+=p.price*qty;return `<div class="cart-row"><img src="${p.img}" alt="${p.name}"><div><h4>${p.name}</h4><small>${money(p.price)}</small><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button><span>${qty}</span><button onclick="changeQty(${p.id},1)">+</button></div><button class="remove" onclick="removeItem(${p.id})">Remove</button></div><strong class="line-price">${money(p.price*qty)}</strong></div>`}).join("");document.getElementById("subtotal").textContent=money(total)}
 function openCart(){document.getElementById("overlay").classList.add("show");document.getElementById("drawer").classList.add("open");renderCart()}
 function closeCart(){document.getElementById("overlay").classList.remove("show");document.getElementById("drawer").classList.remove("open")}
-function demoCheckout(){alert("Thank you for trying Lumina! Checkout and payment will be added in a later step. No order has been placed.");}
+function demoCheckout(){
+ const count=Object.values(cart).reduce((a,b)=>a+b,0);
+ if(!count){alert("Your bag is empty. Add a product before checkout.");return;}
+ renderCheckoutSummary();
+ document.getElementById("checkout-form").style.display="grid";
+ document.getElementById("order-confirmation").classList.remove("show");
+ document.getElementById("checkout-content").style.display="block";
+ document.getElementById("checkout-modal").classList.add("show");
+}
+function renderCheckoutSummary(){
+ const entries=Object.entries(cart).filter(([id,qty])=>products.some(p=>p.id===Number(id))&&qty>0);
+ let total=0;
+ const rows=entries.map(([id,qty])=>{const p=products.find(x=>x.id===Number(id));const line=p.price*qty;total+=line;return `<div class="summary-item"><span>${p.name} × ${qty}</span><strong>${money(line)}</strong></div>`}).join("");
+ document.getElementById("checkout-summary").innerHTML=rows+`<div class="summary-total"><span>Subtotal</span><strong>${money(total)}</strong></div><p class="checkout-disclaimer">Delivery fee is not included and will be confirmed separately.</p>`;
+}
+function closeCheckout(){document.getElementById("checkout-modal").classList.remove("show")}
+function submitOrder(event){
+ event.preventDefault();
+ if(!Object.values(cart).some(q=>q>0)){alert("Your bag is empty.");closeCheckout();return;}
+ const form=document.getElementById("checkout-form");
+ if(!form.reportValidity())return;
+ const name=document.getElementById("customer-name").value.trim();
+ document.getElementById("confirmation-message").textContent=`Thank you, ${name}. This is a checkout demonstration only. Your details were not sent, no order was created, and no payment was taken.`;
+ document.getElementById("checkout-content").style.display="none";
+ document.getElementById("order-confirmation").classList.add("show");
+}
+function finishDemoOrder(){closeCheckout();document.getElementById("order-confirmation").classList.remove("show");document.getElementById("checkout-content").style.display="block";}
 renderFilters();renderProducts();updateCount();renderCart();
 </script></body></html>
