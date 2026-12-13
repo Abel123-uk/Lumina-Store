@@ -4,16 +4,225 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lumina | Luxury Online Shopping</title>
+  <meta name="description" content="Discover beautiful products at Lumina Ethiopia.">
+  <title>Lumina | Elegance in Every Choice</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: #faf8f3;
+      color: #24211d;
+    }
+
+    header {
+      background: #fffdf9;
+      padding: 24px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e9dfcc;
+    }
+
+    .logo {
+      font-size: 30px;
+      letter-spacing: 7px;
+      color: #a27c3e;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #29251f;
+      margin-left: 22px;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 110px 20px;
+      background: #eee7da;
+    }
+
+    .hero p {
+      color: #96733f;
+      letter-spacing: 5px;
+      font-size: 12px;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+
+    .hero .description {
+      color: #686157;
+      letter-spacing: 1px;
+      margin-bottom: 35px;
+    }
+
+    .shop-button {
+      display: inline-block;
+      background: #29251f;
+      color: white;
+      padding: 16px 35px;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      letter-spacing: 2px;
+      font-size: 12px;
+    }
+
+    .categories {
+      padding: 70px 7%;
+      text-align: center;
+    }
+
+    .categories h2 {
+      font-size: 34px;
+      font-weight: normal;
+      margin-bottom: 15px;
+    }
+
+    .categories .subtitle {
+      color: #827a6f;
+      margin-bottom: 40px;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .category {
+      background: #eee7da;
+      padding: 45px 15px;
+      border: 1px solid #e5dac8;
+    }
+
+    .category h3 {
+      font-size: 21px;
+      font-weight: normal;
+      margin-bottom: 10px;
+    }
+
+    .category p {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: #766c5e;
+    }
+
+    footer {
+      background: #29251f;
+      color: #e8d9bb;
+      padding: 35px 20px;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 11px;
+      }
+
+      .category-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 75px 15px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-  <h1>Welcome to Lumina</h1>
-  <p>Elegance in Every Choice.</p>
+  <header>
+    <div class="logo">LUMINA</div>
 
-  <h2>Discover Our Collection</h2>
-  <p>Explore fashion, beauty, electronics,
-  accessories and more.</p>
+    <nav>
+      <a href="#">HOME</a>
+      <a href="#categories">COLLECTION</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p>WELCOME TO LUMINA</p>
+
+    <h1>Elegance in Every Choice.</h1>
+
+    <div class="description">
+      Discover a world of beauty, style and timeless elegance.
+    </div>
+
+    <a href="#categories" class="shop-button">
+      EXPLORE COLLECTION
+    </a>
+  </section>
+
+  <section class="categories" id="categories">
+    <h2>Discover Our Collection</h2>
+
+    <p class="subtitle">
+      Something beautiful for every lifestyle.
+    </p>
+
+    <div class="category-grid">
+
+      <div class="category">
+        <h3>Fashion</h3>
+        <p>Discover your personal style.</p>
+      </div>
+
+      <div class="category">
+        <h3>Shoes & Bags</h3>
+        <p>Style in every detail.</p>
+      </div>
+
+      <div class="category">
+        <h3>Beauty</h3>
+        <p>Celebrate your beauty.</p>
+      </div>
+
+      <div class="category">
+        <h3>Electronics</h3>
+        <p>Technology meets lifestyle.</p>
+      </div>
+
+      <div class="category">
+        <h3>Home & Living</h3>
+        <p>Make every space special.</p>
+      </div>
+
+      <div class="category">
+        <h3>Accessories</h3>
+        <p>The perfect finishing touch.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer id="contact">
+    LUMINA — ELEGANCE IN EVERY CHOICE.
+    <p style="margin-top:12px;">Ethiopia</p>
+  </footer>
 
 </body>
 </html>
