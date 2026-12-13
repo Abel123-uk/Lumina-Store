@@ -79,6 +79,19 @@
     .feature-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 70px clamp(35px,7vw,100px); }
     .feature-copy h2 { max-width: 440px; margin-bottom: 20px; }
     .feature-copy p:not(.section-kicker) { max-width: 410px; color: #6f685e; font-size: 13px; line-height: 1.9; margin: 0 0 28px; }
+
+    .catalogue-tools { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin: 0 0 28px; }
+    .catalogue-tools input, .catalogue-tools select { min-height:46px; border:1px solid var(--line); background:var(--white); color:var(--ink); padding:0 14px; font:12px var(--sans); outline-color:var(--gold); }
+    .catalogue-tools input { flex:1 1 240px; }
+    .catalogue-tools select { flex:0 1 210px; }
+    .catalogue-count { margin-left:auto; color:var(--muted); font-size:11px; letter-spacing:.08em; }
+    .product-grid.catalogue-grid { grid-template-columns:repeat(4,1fr); }
+    .catalogue-grid .product-card[hidden] { display:none; }
+    .price { display:block; margin-top:9px; color:var(--ink); font-size:13px; font-weight:600; letter-spacing:.02em; }
+    .price-note { margin-top:28px; color:var(--muted); font-size:11px; line-height:1.7; }
+    @media (max-width: 900px) { .product-grid.catalogue-grid { grid-template-columns:repeat(3,1fr); } }
+    @media (max-width: 640px) { .product-grid.catalogue-grid { grid-template-columns:repeat(2,1fr); } .catalogue-count { width:100%; margin-left:0; } }
+
     .products { background: var(--white); }
     .products-inner { width: min(var(--wrap), calc(100% - 56px)); margin: auto; padding: 96px 0; }
     .product-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; }
@@ -222,28 +235,69 @@
     <section class="products" id="featured">
       <div class="products-inner">
         <div class="section-heading">
-          <div><p class="section-kicker">A few things we love</p><h2>Featured discoveries</h2></div>
-          <p class="section-intro">A first look at the kind of finds you can discover at Lumina.</p>
+          <div><p class="section-kicker">The Lumina collection</p><h2>Shop all discoveries</h2></div>
+          <p class="section-intro">Explore a considered mix of sample finds across fashion, beauty, technology and the home.</p>
         </div>
-        <div class="product-grid">
-          <article class="product-card" data-search="everyday tote bag shoes bags">
-            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=82" alt="Minimal everyday tote bag"><span class="product-tag">Style edit</span><button class="quick-add" data-product="Everyday Tote">Add to bag +</button></div>
-            <div class="product-meta"><h3>Everyday Tote</h3><p>Shoes &amp; Bags</p><span class="price">Price coming soon</span></div>
+        <div class="catalogue-tools" aria-label="Product filters">
+          <input id="catalogueSearch" type="search" placeholder="Search products..." aria-label="Search products">
+          <select id="categoryFilter" aria-label="Filter by category">
+            <option value="all">All categories</option>
+            <option>Fashion</option><option>Shoes &amp; Bags</option><option>Beauty</option>
+            <option>Electronics</option><option>Home &amp; Living</option><option>Accessories</option>
+          </select>
+          <span class="catalogue-count" id="catalogueCount">12 products</span>
+        </div>
+        <div class="product-grid catalogue-grid" id="catalogueGrid">
+          <article class="product-card" data-category="Shoes & Bags" data-search="everyday tote shoes & bags minimal everyday tote handbag">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=82" alt="minimal everyday tote handbag"><span class="product-tag">Style edit</span><button class="quick-add" data-product="Everyday Tote">Add to bag +</button></div>
+            <div class="product-meta"><h3>Everyday Tote</h3><p>Shoes & Bags</p><span class="price">ETB 2,850</span></div>
           </article>
-          <article class="product-card" data-search="ceramic home living vase">
-            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=82" alt="Handcrafted ceramic homeware"><span class="product-tag">For the home</span><button class="quick-add" data-product="Ceramic Form">Add to bag +</button></div>
-            <div class="product-meta"><h3>Ceramic Form</h3><p>Home &amp; Living</p><span class="price">Price coming soon</span></div>
+          <article class="product-card" data-category="Home & Living" data-search="ceramic form vase home & living handcrafted ceramic vase">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=82" alt="handcrafted ceramic vase"><span class="product-tag">For the home</span><button class="quick-add" data-product="Ceramic Form Vase">Add to bag +</button></div>
+            <div class="product-meta"><h3>Ceramic Form Vase</h3><p>Home & Living</p><span class="price">ETB 1,650</span></div>
           </article>
-          <article class="product-card" data-search="beauty skincare essentials">
-            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=82" alt="Skincare essentials"><span class="product-tag">Daily ritual</span><button class="quick-add" data-product="The Daily Ritual">Add to bag +</button></div>
-            <div class="product-meta"><h3>The Daily Ritual</h3><p>Beauty</p><span class="price">Price coming soon</span></div>
+          <article class="product-card" data-category="Beauty" data-search="daily glow set beauty skincare beauty product set">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=82" alt="skincare beauty product set"><span class="product-tag">Daily ritual</span><button class="quick-add" data-product="Daily Glow Set">Add to bag +</button></div>
+            <div class="product-meta"><h3>Daily Glow Set</h3><p>Beauty</p><span class="price">ETB 2,200</span></div>
           </article>
-          <article class="product-card" data-search="watch accessories modern">
-            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=82" alt="Minimal wristwatch"><span class="product-tag">Considered detail</span><button class="quick-add" data-product="Classic Timepiece">Add to bag +</button></div>
-            <div class="product-meta"><h3>Classic Timepiece</h3><p>Accessories</p><span class="price">Price coming soon</span></div>
+          <article class="product-card" data-category="Accessories" data-search="classic timepiece accessories minimal wristwatch">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=82" alt="minimal wristwatch"><span class="product-tag">Considered detail</span><button class="quick-add" data-product="Classic Timepiece">Add to bag +</button></div>
+            <div class="product-meta"><h3>Classic Timepiece</h3><p>Accessories</p><span class="price">ETB 4,200</span></div>
+          </article>
+          <article class="product-card" data-category="Fashion" data-search="modern day dress fashion modern elegant fashion outfit">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=82" alt="modern elegant fashion outfit"><span class="product-tag">New season</span><button class="quick-add" data-product="Modern Day Dress">Add to bag +</button></div>
+            <div class="product-meta"><h3>Modern Day Dress</h3><p>Fashion</p><span class="price">ETB 3,600</span></div>
+          </article>
+          <article class="product-card" data-category="Shoes & Bags" data-search="leather crossbody shoes & bags elegant leather crossbody handbag">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=82" alt="elegant leather crossbody handbag"><span class="product-tag">Everyday icon</span><button class="quick-add" data-product="Leather Crossbody">Add to bag +</button></div>
+            <div class="product-meta"><h3>Leather Crossbody</h3><p>Shoes & Bags</p><span class="price">ETB 3,150</span></div>
+          </article>
+          <article class="product-card" data-category="Electronics" data-search="studio headphones electronics premium wireless headphones">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=82" alt="premium wireless headphones"><span class="product-tag">Sound choice</span><button class="quick-add" data-product="Studio Headphones">Add to bag +</button></div>
+            <div class="product-meta"><h3>Studio Headphones</h3><p>Electronics</p><span class="price">ETB 5,200</span></div>
+          </article>
+          <article class="product-card" data-category="Home & Living" data-search="soft knit throw home & living neutral soft knit throw blanket">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=82" alt="neutral soft knit throw blanket"><span class="product-tag">Slow living</span><button class="quick-add" data-product="Soft Knit Throw">Add to bag +</button></div>
+            <div class="product-meta"><h3>Soft Knit Throw</h3><p>Home & Living</p><span class="price">ETB 2,450</span></div>
+          </article>
+          <article class="product-card" data-category="Beauty" data-search="radiance serum beauty glass skincare serum bottle">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=82" alt="glass skincare serum bottle"><span class="product-tag">Skin essential</span><button class="quick-add" data-product="Radiance Serum">Add to bag +</button></div>
+            <div class="product-meta"><h3>Radiance Serum</h3><p>Beauty</p><span class="price">ETB 1,350</span></div>
+          </article>
+          <article class="product-card" data-category="Shoes & Bags" data-search="everyday sneakers shoes & bags clean white casual sneakers">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=82" alt="clean white casual sneakers"><span class="product-tag">On the move</span><button class="quick-add" data-product="Everyday Sneakers">Add to bag +</button></div>
+            <div class="product-meta"><h3>Everyday Sneakers</h3><p>Shoes & Bags</p><span class="price">ETB 3,900</span></div>
+          </article>
+          <article class="product-card" data-category="Accessories" data-search="minimal pendant accessories minimal gold pendant jewelry">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=82" alt="minimal gold pendant jewelry"><span class="product-tag">Finishing touch</span><button class="quick-add" data-product="Minimal Pendant">Add to bag +</button></div>
+            <div class="product-meta"><h3>Minimal Pendant</h3><p>Accessories</p><span class="price">ETB 1,850</span></div>
+          </article>
+          <article class="product-card" data-category="Electronics" data-search="wireless speaker electronics compact wireless speaker">
+            <div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=82" alt="compact wireless speaker"><span class="product-tag">Good company</span><button class="quick-add" data-product="Wireless Speaker">Add to bag +</button></div>
+            <div class="product-meta"><h3>Wireless Speaker</h3><p>Electronics</p><span class="price">ETB 4,700</span></div>
           </article>
         </div>
-        <p class="price-note">Preview items only — product availability and pricing will be added when the catalogue is connected.</p>
+        <p class="price-note">Sample catalogue for demonstration only. Prices are illustrative ETB amounts, not live offers. Product availability, delivery, payments and order processing are not connected yet.</p>
       </div>
     </section>
 
@@ -289,11 +343,30 @@
     });
     searchInput.addEventListener('input', () => {
       const query = searchInput.value.trim().toLowerCase();
-      document.querySelectorAll('.product-card').forEach(card => {
-        card.hidden = query && !(card.dataset.search + ' ' + card.innerText).toLowerCase().includes(query);
-      });
+      document.getElementById('catalogueSearch').value = query;
+      document.getElementById('categoryFilter').value = 'all';
+      filterCatalogue();
       document.getElementById('featured').scrollIntoView({behavior:'smooth', block:'start'});
     });
+
+
+    const catalogueSearch = document.getElementById('catalogueSearch');
+    const categoryFilter = document.getElementById('categoryFilter');
+    const catalogueCount = document.getElementById('catalogueCount');
+    function filterCatalogue() {
+      const query = catalogueSearch.value.trim().toLowerCase();
+      const category = categoryFilter.value;
+      let visible = 0;
+      document.querySelectorAll('#catalogueGrid .product-card').forEach(card => {
+        const matchesText = !query || (card.dataset.search + ' ' + card.innerText).toLowerCase().includes(query);
+        const matchesCategory = category === 'all' || card.dataset.category === category;
+        card.hidden = !(matchesText && matchesCategory);
+        if (!card.hidden) visible += 1;
+      });
+      catalogueCount.textContent = visible + (visible === 1 ? ' product' : ' products');
+    }
+    catalogueSearch.addEventListener('input', filterCatalogue);
+    categoryFilter.addEventListener('change', filterCatalogue);
 
     let bagCount = 0;
     const toast = document.getElementById('toast');
