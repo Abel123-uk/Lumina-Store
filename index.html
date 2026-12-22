@@ -37,7 +37,38 @@
 </head>
 <body>
 <div class="announcement">COMPLIMENTARY DELIVERY ON SELECT ORDERS · DISCOVER THE LUMINA EDIT</div>
-<header><div class="wrap head"><div class="brand">LUMINA<small>CURATED LIVING</small></div><nav class="nav"><a href="#catalogue">SHOP ALL</a><a href="#catalogue">COLLECTIONS</a><a href="#about">OUR STORY</a></nav><div class="actions"><button class="cart-btn" onclick="openCart()">BAG <span id="bag-count">0</span></button></div></div></header>
+
+<header>
+  <div class="wrap head">
+    <div class="brand">
+      LUMINA
+      <small>CURATED LIVING</small>
+    </div>
+
+    <nav class="nav">
+      <a href="#catalogue" data-i18n="shop">SHOP ALL</a>
+      <a href="#catalogue" data-i18n="collections">COLLECTIONS</a>
+      <a href="#about" data-i18n="story">OUR STORY</a>
+    </nav>
+
+    <div class="actions">
+      <select id="language-selector" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="am">አማርኛ</option>
+        <option value="om">Afaan Oromo</option>
+        <option value="ar">العربية</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+        <option value="zh">中文</option>
+      </select>
+
+      <button class="cart-btn" onclick="openCart()">
+        <span data-i18n="bag">BAG</span>
+        <span id="bag-count">0</span>
+      </button>
+    </div>
+  </div>
+</header>
 <main class="wrap">
 <section class="hero"><div><div class="eyebrow">THE LUMINA COLLECTION</div><h1>Considered pieces.<br>Elevated everyday.</h1><p>Discover a thoughtful edit of fashion, accessories, beauty, technology and home essentials — selected to bring a little more beauty to every day.</p><a class="dark-link" href="#catalogue">EXPLORE THE COLLECTION</a></div><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85" alt="Curated fashion collection"></section>
 <section id="catalogue"><div class="section-head"><div><div class="eyebrow">SHOP THE EDIT</div><h2>Featured pieces</h2></div><div class="tools"><input class="search" id="search" placeholder="Search products..." oninput="renderProducts()"></div></div>
