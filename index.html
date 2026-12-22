@@ -37,7 +37,30 @@
 </head>
 <body>
 <div class="announcement">COMPLIMENTARY DELIVERY ON SELECT ORDERS · DISCOVER THE LUMINA EDIT</div>
-<header><div class="wrap head"><div class="brand">LUMINA<small>CURATED LIVING</small></div><nav class="nav"><a href="#catalogue">SHOP ALL</a><a href="#catalogue">COLLECTIONS</a><a href="#about">OUR STORY</a></nav><div class="actions"><button class="cart-btn" onclick="openCart()">BAG <span id="bag-count">0</span></button></div></div></header>
+
+<header>
+  <div class="wrap head">
+    <div class="brand">LUMINA<small>CURATED LIVING</small></div>
+    <nav class="nav">
+      <a href="#catalogue">SHOP ALL</a>
+      <a href="#catalogue">COLLECTIONS</a>
+      <a href="#about">OUR STORY</a>
+    </nav>
+    <div class="actions">
+      <select id="language-selector">
+        <option value="en">English</option>
+        <option value="am">አማርኛ</option>
+        <option value="om">Afaan Oromo</option>
+        <option value="ar">العربية</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+        <option value="zh">中文</option>
+      </select>
+      <button class="cart-btn" onclick="openCart()">BAG <span id="bag-count">0</span></button>
+    </div>
+  </div>
+</header>
+
 <main class="wrap">
 <section class="hero"><div><div class="eyebrow">THE LUMINA COLLECTION</div><h1>Considered pieces.<br>Elevated everyday.</h1><p>Discover a thoughtful edit of fashion, accessories, beauty, technology and home essentials — selected to bring a little more beauty to every day.</p><a class="dark-link" href="#catalogue">EXPLORE THE COLLECTION</a></div><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85" alt="Curated fashion collection"></section>
 <section id="catalogue"><div class="section-head"><div><div class="eyebrow">SHOP THE EDIT</div><h2>Featured pieces</h2></div><div class="tools"><input class="search" id="search" placeholder="Search products..." oninput="renderProducts()"></div></div>
@@ -138,4 +161,105 @@ function submitOrder(event){
 }
 function finishDemoOrder(){closeCheckout();document.getElementById("order-confirmation").classList.remove("show");document.getElementById("checkout-content").style.display="block";}
 renderFilters();renderProducts();updateCount();renderCart();
+ 
+const translations = {
+  en: {
+    shop: "SHOP ALL",
+    collections: "COLLECTIONS",
+    story: "OUR STORY",
+    bag: "BAG",
+    search: "Search products...",
+    all: "All",
+    add: "ADD TO BAG"
+  },
+  am: {
+    shop: "ሁሉንም ይግዙ",
+    collections: "ስብስቦች",
+    story: "ስለ እኛ",
+    bag: "ቦርሳ",
+    search: "ምርቶችን ይፈልጉ...",
+    all: "ሁሉም",
+    add: "ወደ ቦርሳ ጨምር"
+  },
+  om: {
+    shop: "HUNDAA BITADHU",
+    collections: "WALITTI QABAMOOTA",
+    story: "SEENAA KEENYA",
+    bag: "BOORSAA",
+    search: "Oomisha barbaadi...",
+    all: "Hunda",
+    add: "BOORSAA KEESSATTI DABALI"
+  },
+  ar: {
+    shop: "تسوق الكل",
+    collections: "المجموعات",
+    story: "قصتنا",
+    bag: "الحقيبة",
+    search: "ابحث عن المنتجات...",
+    all: "الكل",
+    add: "أضف إلى الحقيبة"
+  },
+  fr: {
+    shop: "TOUT ACHETER",
+    collections: "COLLECTIONS",
+    story: "NOTRE HISTOIRE",
+    bag: "PANIER",
+    search: "Rechercher des produits...",
+    all: "Tout",
+    add: "AJOUTER AU PANIER"
+  },
+  es: {
+    shop: "VER TODO",
+    collections: "COLECCIONES",
+    story: "NUESTRA HISTORIA",
+    bag: "BOLSA",
+    search: "Buscar productos...",
+    all: "Todo",
+    add: "AÑADIR A LA BOLSA"
+  },
+  zh: {
+    shop: "全部商品",
+    collections: "系列",
+    story: "品牌故事",
+    bag: "购物袋",
+    search: "搜索商品...",
+    all: "全部",
+    add: "加入购物袋"
+  }
+};
+
+const languageSelector = document.getElementById("language-selector");
+
+function changeLanguage(lang) {
+  const t = translations[lang] || translations.en;
+
+  document.querySelectorAll(".nav a").forEach((link, index) => {
+    link.textContent = [t.shop, t.collections, t.story][index];
+  });
+
+  document.querySelector(".cart-btn").childNodes[0].textContent = t.bag + " ";
+
+  const search = document.getElementById("search");
+  if (search) search.placeholder = t.search;
+
+  document.querySelectorAll(".filter-btn").forEach(button => {
+    if (button.dataset.category === "All") {
+      button.textContent = t.all;
+    }
+  });
+
+  document.querySelectorAll(".add-btn").forEach(button => {
+    button.textContent = t.add;
+  });
+
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.documentElement.lang = lang;
+}
+
+languageSelector.addEventListener("change", function() {
+  changeLanguage(this.value);
+});
+
+changeLanguage("en");
+
 </script></body></html>
