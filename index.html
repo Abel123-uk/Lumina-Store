@@ -122,7 +122,27 @@ const products=[
 const categories=["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories"];
 let active="All",cart=JSON.parse(localStorage.getItem("luminaCart")||"{}");
 const money=n=>"ETB "+Number(n).toLocaleString("en-US");
-function renderFilters(){document.getElementById("filters").innerHTML=categories.map(c=>`<button class="${active===c?"active":""}" onclick="setCategory('${c}')">${c}</button>`).join("")}
+
+function renderFilters(){
+  const lang = document.getElementById("language-selector").value;
+
+  const categoryTranslations = {
+    en: ["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories"],
+    am: ["ሁሉም","ፋሽን","ጫማ እና ቦርሳ","ውበት","ኤሌክትሮኒክስ","ቤት እና ኑሮ","መለዋወጫዎች"],
+    om: ["Hunda","Faashinii","Kophee fi Boorsaa","Bareedina","Elektirooniksii","Mana fi Jireenya","Miidhagina"],
+    ar: ["الكل","الأزياء","الأحذية والحقائب","الجمال","الإلكترونيات","المنزل والمعيشة","الإكسسوارات"],
+    fr: ["Tout","Mode","Chaussures et sacs","Beauté","Électronique","Maison et déco","Accessoires"],
+    es: ["Todo","Moda","Zapatos y bolsos","Belleza","Electrónica","Hogar y vida","Accesorios"],
+    zh: ["全部","时尚","鞋包","美妆","电子产品","家居生活","配饰"]
+  };
+
+  const names = categoryTranslations[lang] || categoryTranslations.en;
+
+  document.getElementById("filters").innerHTML = categories.map((c,i) =>
+    `<button class="${active===c?"active":""}" onclick="setCategory('${c}')">${names[i] || c}</button>`
+  ).join("");
+}
+
 function setCategory(c){active=c;renderFilters();renderProducts()}
 function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=products.filter(p=>(active==="All"||p.cat===active)&&(p.name.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q)));document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><img src="${p.img}" alt="${p.name}" loading="lazy"><div class="p-info"><div class="category">${p.cat}</div><h3>${p.name}</h3><div class="price">${money(p.price)}</div><button class="add" onclick="addToCart(${p.id})">ADD TO BAG</button></div></article>`).join(""):`<div class="empty">No products found. Try another search.</div>`}
 function save(){localStorage.setItem("luminaCart",JSON.stringify(cart));updateCount();renderCart()}
