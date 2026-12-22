@@ -112,61 +112,141 @@
  </div>
 </div>
 
-<script>
-const products=[
-{id:1,name:"Linen Tailored Shirt",cat:"Fashion",price:2850,img:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=80"},
-{id:2,name:"Classic Everyday Dress",cat:"Fashion",price:4200,img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"},
-{id:3,name:"Leather Crossbody Bag",cat:"Shoes & Bags",price:5600,img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80"},
-{id:4,name:"Minimal Leather Sneakers",cat:"Shoes & Bags",price:6800,img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"},
-{id:5,name:"Daily Glow Skincare Set",cat:"Beauty",price:1950,img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
-{id:6,name:"Botanical Face Serum",cat:"Beauty",price:1450,img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80"},
-{id:7,name:"Wireless Headphones",cat:"Electronics",price:7900,img:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80"},
-{id:8,name:"Smart Everyday Watch",cat:"Electronics",price:9800,img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80"},
-{id:9,name:"Sculptural Ceramic Vase",cat:"Home & Living",price:1750,img:"https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=80"},
-{id:10,name:"Soft Woven Throw",cat:"Home & Living",price:3200,img:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80"},
-{id:11,name:"Classic Gold-Tone Watch",cat:"Accessories",price:6200,img:"https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=700&q=80"},
-{id:12,name:"Everyday Sunglasses",cat:"Accessories",price:2300,img:"https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80"}
-];
-const categories=["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories"];
-let active="All",cart=JSON.parse(localStorage.getItem("luminaCart")||"{}");
-const money=n=>"ETB "+Number(n).toLocaleString("en-US");
-function renderFilters(){document.getElementById("filters").innerHTML=categories.map(c=>`<button class="${active===c?"active":""}" onclick="setCategory('${c}')">${c}</button>`).join("")}
-function setCategory(c){active=c;renderFilters();renderProducts()}
-function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=products.filter(p=>(active==="All"||p.cat===active)&&(p.name.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q)));document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><img src="${p.img}" alt="${p.name}" loading="lazy"><div class="p-info"><div class="category">${p.cat}</div><h3>${p.name}</h3><div class="price">${money(p.price)}</div><button class="add" onclick="addToCart(${p.id})">ADD TO BAG</button></div></article>`).join(""):`<div class="empty">No products found. Try another search.</div>`}
-function save(){localStorage.setItem("luminaCart",JSON.stringify(cart));updateCount();renderCart()}
-function addToCart(id){cart[id]=(cart[id]||0)+1;save();openCart()}
-function changeQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];save()}
-function removeItem(id){delete cart[id];save()}
-function updateCount(){document.getElementById("bag-count").textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
-function renderCart(){const entries=Object.entries(cart).filter(([id,qty])=>products.some(p=>p.id===Number(id))&&qty>0);const el=document.getElementById("cart-items");if(!entries.length){el.innerHTML='<div class="cart-empty">Your bag is currently empty.<br>Discover something beautiful in our collection.</div>';document.getElementById("subtotal").textContent=money(0);return}let total=0;el.innerHTML=entries.map(([id,qty])=>{const p=products.find(x=>x.id===Number(id));total+=p.price*qty;return `<div class="cart-row"><img src="${p.img}" alt="${p.name}"><div><h4>${p.name}</h4><small>${money(p.price)}</small><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button><span>${qty}</span><button onclick="changeQty(${p.id},1)">+</button></div><button class="remove" onclick="removeItem(${p.id})">Remove</button></div><strong class="line-price">${money(p.price*qty)}</strong></div>`}).join("");document.getElementById("subtotal").textContent=money(total)}
-function openCart(){document.getElementById("overlay").classList.add("show");document.getElementById("drawer").classList.add("open");renderCart()}
-function closeCart(){document.getElementById("overlay").classList.remove("show");document.getElementById("drawer").classList.remove("open")}
-function demoCheckout(){
- const count=Object.values(cart).reduce((a,b)=>a+b,0);
- if(!count){alert("Your bag is empty. Add a product before checkout.");return;}
- renderCheckoutSummary();
- document.getElementById("checkout-form").style.display="grid";
- document.getElementById("order-confirmation").classList.remove("show");
- document.getElementById("checkout-content").style.display="block";
- document.getElementById("checkout-modal").classList.add("show");
+
+const translations = {
+  en: {
+    shop: "SHOP ALL",
+    collections: "COLLECTIONS",
+    story: "OUR STORY",
+    bag: "BAG",
+    add: "ADD TO BAG",
+    search: "Search products...",
+    all: "All",
+    fashion: "Fashion",
+    shoes: "Shoes & Bags",
+    beauty: "Beauty",
+    electronics: "Electronics",
+    home: "Home & Living",
+    accessories: "Accessories"
+  },
+  am: {
+    shop: "ሁሉንም ይግዙ",
+    collections: "ስብስቦች",
+    story: "ስለ እኛ",
+    bag: "ቦርሳ",
+    add: "ወደ ቦርሳ ጨምር",
+    search: "ምርቶችን ፈልግ...",
+    all: "ሁሉም",
+    fashion: "ፋሽን",
+    shoes: "ጫማ እና ቦርሳ",
+    beauty: "ውበት",
+    electronics: "ኤሌክትሮኒክስ",
+    home: "ቤት እና ኑሮ",
+    accessories: "መለዋወጫዎች"
+  },
+  om: {
+    shop: "HUNDAA BITADHAA",
+    collections: "WALITTI QABIINSA",
+    story: "SEENAA KEENYA",
+    bag: "BOORSA",
+    add: "BOORSA KEESSATTI DABALI",
+    search: "Oomisha barbaadi...",
+    all: "Hunda",
+    fashion: "Faashinii",
+    shoes: "Kophee fi Boorsaa",
+    beauty: "Bareedina",
+    electronics: "Elektirooniksii",
+    home: "Mana fi Jireenya",
+    accessories: "Meeshaalee dabalataa"
+  },
+  ar: {
+    shop: "تسوق الكل",
+    collections: "المجموعات",
+    story: "قصتنا",
+    bag: "الحقيبة",
+    add: "أضف إلى الحقيبة",
+    search: "ابحث عن المنتجات...",
+    all: "الكل",
+    fashion: "الأزياء",
+    shoes: "الأحذية والحقائب",
+    beauty: "الجمال",
+    electronics: "الإلكترونيات",
+    home: "المنزل والمعيشة",
+    accessories: "الإكسسوارات"
+  },
+  fr: {
+    shop: "TOUT ACHETER",
+    collections: "COLLECTIONS",
+    story: "NOTRE HISTOIRE",
+    bag: "PANIER",
+    add: "AJOUTER AU PANIER",
+    search: "Rechercher des produits...",
+    all: "Tout",
+    fashion: "Mode",
+    shoes: "Chaussures et sacs",
+    beauty: "Beauté",
+    electronics: "Électronique",
+    home: "Maison et décoration",
+    accessories: "Accessoires"
+  },
+  es: {
+    shop: "COMPRAR TODO",
+    collections: "COLECCIONES",
+    story: "NUESTRA HISTORIA",
+    bag: "BOLSA",
+    add: "AÑADIR A LA BOLSA",
+    search: "Buscar productos...",
+    all: "Todo",
+    fashion: "Moda",
+    shoes: "Zapatos y bolsos",
+    beauty: "Belleza",
+    electronics: "Electrónica",
+    home: "Hogar y decoración",
+    accessories: "Accesorios"
+  },
+  zh: {
+    shop: "全部商品",
+    collections: "精选系列",
+    story: "品牌故事",
+    bag: "购物袋",
+    add: "加入购物袋",
+    search: "搜索商品...",
+    all: "全部",
+    fashion: "时尚",
+    shoes: "鞋包",
+    beauty: "美妆",
+    electronics: "电子产品",
+    home: "家居生活",
+    accessories: "配饰"
+  }
+};
+
+let currentLanguage = "en";
+
+function changeLanguage(lang) {
+  currentLanguage = translations[lang] ? lang : "en";
+  const t = translations[currentLanguage];
+
+  document.documentElement.lang = currentLanguage;
+  document.documentElement.dir =
+    currentLanguage === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.dataset.i18n;
+    if (t[key]) el.textContent = t[key];
+  });
+
+  const search = document.getElementById("search");
+  if (search) search.placeholder = t.search;
+
+  renderFilters();
+  renderProducts();
 }
-function renderCheckoutSummary(){
- const entries=Object.entries(cart).filter(([id,qty])=>products.some(p=>p.id===Number(id))&&qty>0);
- let total=0;
- const rows=entries.map(([id,qty])=>{const p=products.find(x=>x.id===Number(id));const line=p.price*qty;total+=line;return `<div class="summary-item"><span>${p.name} × ${qty}</span><strong>${money(line)}</strong></div>`}).join("");
- document.getElementById("checkout-summary").innerHTML=rows+`<div class="summary-total"><span>Subtotal</span><strong>${money(total)}</strong></div><p class="checkout-disclaimer">Delivery fee is not included and will be confirmed separately.</p>`;
-}
-function closeCheckout(){document.getElementById("checkout-modal").classList.remove("show")}
-function submitOrder(event){
- event.preventDefault();
- if(!Object.values(cart).some(q=>q>0)){alert("Your bag is empty.");closeCheckout();return;}
- const form=document.getElementById("checkout-form");
- if(!form.reportValidity())return;
- const name=document.getElementById("customer-name").value.trim();
- document.getElementById("confirmation-message").textContent=`Thank you, ${name}. This is a checkout demonstration only. Your details were not sent, no order was created, and no payment was taken.`;
- document.getElementById("checkout-content").style.display="none";
- document.getElementById("order-confirmation").classList.add("show");
-}
-function finishDemoOrder(){closeCheckout();document.getElementById("order-confirmation").classList.remove("show");document.getElementById("checkout-content").style.display="block";}
-renderFilters();renderProducts();updateCount();renderCart();
-</script></body></html>
+
+document.getElementById("language-selector")
+  .addEventListener("change", event => {
+    changeLanguage(event.target.value);
+  });
+
+changeLanguage("en");
+  
