@@ -283,14 +283,17 @@ const languageSelector = document.getElementById("language-selector");
 function changeLanguage(lang) {
   const t = translations[lang] || translations.en;
 
-  document.querySelectorAll(".nav a").forEach((link, index) => {
-    link.textContent = [t.shop, t.collections, t.story][index];
+  document.querySelectorAll(".nav a").forEach((link, i) => {
+    link.textContent = [t.shop, t.collections, t.story][i];
   });
 
   document.querySelector(".cart-btn").childNodes[0].textContent = t.bag + " ";
 
-  const search = document.getElementById("search");
-  if (search) search.placeholder = t.search;
+  document.getElementById("search").placeholder = t.search;
+
+  document.querySelector(".hero h1").textContent = t.hero;
+  document.querySelector(".hero p").textContent = t.intro;
+  document.querySelector(".section-head h2").textContent = t.featured;
 
   document.querySelectorAll(".add").forEach(button => {
     button.textContent = t.add;
