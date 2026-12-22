@@ -242,8 +242,7 @@ function changeLanguage(lang) {
   const search = document.getElementById("search");
   if (search) search.placeholder = t.search;
 
-  document.querySelectorAll(".filter-btn").forEach(button => {
-    if (button.dataset.category === "All") {
+document.querySelectorAll(".filter").forEach(button => {    if (button.dataset.category === "All") {
       button.textContent = t.all;
     }
   });
