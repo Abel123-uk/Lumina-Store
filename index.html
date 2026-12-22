@@ -248,8 +248,7 @@ function changeLanguage(lang) {
     }
   });
 
-  document.querySelectorAll(".add-btn").forEach(button => {
-    button.textContent = t.add;
+document.querySelectorAll(".add").forEach(button => {    button.textContent = t.add;
   });
 
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
