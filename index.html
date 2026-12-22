@@ -262,22 +262,13 @@ function changeLanguage(lang) {
   const search = document.getElementById("search");
   if (search) search.placeholder = t.search;
 
-document.querySelectorAll(".filter").forEach(button => {    if (button.dataset.category === "All") {
-      button.textContent = t.all;
-    }
-  });
-
-document.querySelectorAll(".add").forEach(button => {    button.textContent = t.add;
+  document.querySelectorAll(".add").forEach(button => {
+    button.textContent = t.add;
   });
 
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   document.documentElement.lang = lang;
+
+  renderFilters();
 }
-
-languageSelector.addEventListener("change", function() {
-  changeLanguage(this.value);
-});
-
-changeLanguage("en");
-
 </script></body></html>
