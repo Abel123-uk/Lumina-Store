@@ -6,8 +6,10 @@
 <title>LUMINA — Curated Living</title>
 <style>
 :root{--ink:#242321;--muted:#77736d;--paper:#f8f6f1;--white:#fff;--gold:#b89b6b;--line:#e8e3da;--dark:#282724}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input{font:inherit}button{cursor:pointer}.announcement{background:var(--dark);color:#f8f4ec;text-align:center;padding:10px;font-size:11px;letter-spacing:2px}.wrap{max-width:1240px;margin:auto;padding:0 28px}header{background:rgba(248,246,241,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.head{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:29px;letter-spacing:5px}.brand small{display:block;font:9px Arial;letter-spacing:4px;text-align:center;color:var(--muted);margin-top:3px}.nav{display:flex;gap:25px}.nav a{font-size:11px;letter-spacing:1.5px;text-decoration:none;color:var(--ink)}.actions{display:flex;align-items:center;gap:12px}.cart-btn{background:var(--dark);color:white;border:0;padding:12px 17px;font-size:11px;letter-spacing:1px}.cart-btn span{background:var(--gold);color:#fff;border-radius:20px;padding:3px 7px;margin-left:6px}.hero{padding:65px 0 55px;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.hero h1{font:clamp(42px,5vw,68px)/1.08 Georgia,serif;font-weight:400;margin:18px 0}.hero p{color:var(--muted);line-height:1.8;max-width:440px;font-size:14px}.hero img{width:100%;height:390px;object-fit:cover}.dark-link{display:inline-block;background:var(--dark);color:white;text-decoration:none;padding:15px 23px;margin-top:14px;font-size:10px;letter-spacing:2px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:22px 0}.section-head h2{font:36px Georgia,serif;font-weight:400;margin:8px 0}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.filters button{border:1px solid var(--line);background:transparent;padding:10px 15px;color:var(--muted);font-size:11px}.filters button.active{background:var(--dark);color:white;border-color:var(--dark)}.tools{display:flex;gap:10px;align-items:center}.search{border:1px solid var(--line);background:white;padding:12px 14px;min-width:220px;outline:none}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 18px;padding-bottom:65px}.product{background:white}.product img{width:100%;height:245px;object-fit:cover;background:#eee}.p-info{padding:15px}.category{font-size:9px;color:var(--gold);letter-spacing:2px;text-transform:uppercase}.product h3{font:19px Georgia,serif;font-weight:400;margin:9px 0}.price{font-size:13px;font-weight:bold}.add{width:100%;border:1px solid var(--dark);background:white;padding:12px;margin-top:13px;font-size:10px;letter-spacing:1.5px}.add:hover{background:var(--dark);color:white}.empty{grid-column:1/-1;text-align:center;padding:45px;color:var(--muted)}footer{background:var(--dark);color:#eee;padding:35px 0;text-align:center;font:10px Arial;letter-spacing:2px}
-.overlay{display:none;position:fixed;inset:0;background:#0008;z-index:10}.overlay.show{display:block}.drawer{position:fixed;right:0;top:0;height:100%;width:min(470px,100%);background:var(--paper);z-index:11;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column;box-shadow:-10px 0 35px #0002}.drawer.open{transform:translateX(0)}.drawer-head{padding:24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.drawer-head h2{font:30px Georgia,serif;font-weight:400;margin:0}.close{border:0;background:none;font-size:27px}.cart-items{padding:10px 24px;overflow:auto;flex:1}.cart-row{display:grid;grid-template-columns:76px 1fr auto;gap:13px;padding:17px 0;border-bottom:1px solid var(--line);align-items:center}.cart-row img{width:76px;height:86px;object-fit:cover}.cart-row h4{font:16px Georgia,serif;margin:0 0 7px}.cart-row small{color:var(--muted)}.qty{display:flex;align-items:center;gap:10px;margin-top:9px}.qty button{width:25px;height:25px;border:1px solid var(--line);background:white}.remove{border:0;background:none;color:#887b6b;font-size:11px;text-decoration:underline;margin-top:8px}.line-price{font-size:12px;white-space:nowrap}.cart-foot{padding:22px 24px;border-top:1px solid var(--line);background:white}.total-line{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px}.note{font-size:11px;color:var(--muted);line-height:1.5;margin:10px 0}.checkout{width:100%;background:var(--dark);color:white;border:0;padding:16px;letter-spacing:2px;font-size:11px}.cart-empty{text-align:center;color:var(--muted);padding:45px 10px;line-height:1.7}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input{font:inherit}button{cursor:pointer}.announcement{background:var(--dark);color:#f8f4ec;text-align:center;padding:10px;font-size:11px;letter-spacing:2px}.wrap{max-width:1240px;margin:auto;padding:0 28px}header{background:rgba(248,246,241,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.head{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:29px;letter-spacing:5px}.brand small{display:block;font:9px Arial;letter-spacing:4px;text-align:center;color:var(--muted);margin-top:3px}.nav{display:flex;gap:25px}.nav a{font-size:11px;letter-spacing:1.5px;text-decoration:none;color:var(--ink)}.actions{display:flex;align-items:center;gap:12px}.cart-btn{background:var(--dark);color:white;border:0;padding:12px 17px;font-size:11px;letter-spacing:1px}.cart-btn span{background:var(--gold);color:#fff;border-radius:20px;padding:3px 7px;margin-inline-start:6px}.hero{padding:65px 0 55px;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.hero h1{font:clamp(42px,5vw,68px)/1.08 Georgia,serif;font-weight:400;margin:18px 0}.hero p{color:var(--muted);line-height:1.8;max-width:440px;font-size:14px}.hero img{width:100%;height:390px;object-fit:cover}.dark-link{display:inline-block;background:var(--dark);color:white;text-decoration:none;padding:15px 23px;margin-top:14px;font-size:10px;letter-spacing:2px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:22px 0}.section-head h2{font:36px Georgia,serif;font-weight:400;margin:8px 0}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.filters button{border:1px solid var(--line);background:transparent;padding:10px 15px;color:var(--muted);font-size:11px}.filters button.active{background:var(--dark);color:white;border-color:var(--dark)}.tools{display:flex;gap:10px;align-items:center}.search{border:1px solid var(--line);background:white;padding:12px 14px;min-width:220px;outline:none}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 18px;padding-bottom:65px}.product{background:white}.product img{width:100%;height:245px;object-fit:cover;background:#eee}.p-info{padding:15px}.category{font-size:9px;color:var(--gold);letter-spacing:2px;text-transform:uppercase}.product h3{font:19px Georgia,serif;font-weight:400;margin:9px 0}.price{font-size:13px;font-weight:bold}.add{width:100%;border:1px solid var(--dark);background:white;padding:12px;margin-top:13px;font-size:10px;letter-spacing:1.5px}.add:hover{background:var(--dark);color:white}.empty{grid-column:1/-1;text-align:center;padding:45px;color:var(--muted)}footer{background:var(--dark);color:#eee;padding:35px 0;text-align:center;font:10px Arial;letter-spacing:2px}
+.overlay{display:none;position:fixed;inset:0;background:#0008;z-index:10}.overlay.show{display:block}.drawer{position:fixed;inset-inline-end:0;top:0;height:100%;width:min(470px,100%);background:var(--paper);z-index:11;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column;box-shadow:-10px 0 35px #0002}
+html[dir="rtl"] .drawer{transform:translateX(-105%)}
+.drawer.open{transform:translateX(0) !important}.drawer-head{padding:24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.drawer-head h2{font:30px Georgia,serif;font-weight:400;margin:0}.close{border:0;background:none;font-size:27px}.cart-items{padding:10px 24px;overflow:auto;flex:1}.cart-row{display:grid;grid-template-columns:76px 1fr auto;gap:13px;padding:17px 0;border-bottom:1px solid var(--line);align-items:center}.cart-row img{width:76px;height:86px;object-fit:cover}.cart-row h4{font:16px Georgia,serif;margin:0 0 7px}.cart-row small{color:var(--muted)}.qty{display:flex;align-items:center;gap:10px;margin-top:9px}.qty button{width:25px;height:25px;border:1px solid var(--line);background:white}.remove{border:0;background:none;color:#887b6b;font-size:11px;text-decoration:underline;margin-top:8px}.line-price{font-size:12px;white-space:nowrap}.cart-foot{padding:22px 24px;border-top:1px solid var(--line);background:white}.total-line{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px}.note{font-size:11px;color:var(--muted);line-height:1.5;margin:10px 0}.checkout{width:100%;background:var(--dark);color:white;border:0;padding:16px;letter-spacing:2px;font-size:11px}.cart-empty{text-align:center;color:var(--muted);padding:45px 10px;line-height:1.7}
 
 .checkout-modal{display:none;position:fixed;inset:0;background:#0009;z-index:20;overflow:auto;padding:28px 14px}
 .checkout-modal.show{display:block}.checkout-panel{max-width:900px;margin:20px auto;background:var(--paper);box-shadow:0 15px 55px #0003}
@@ -36,18 +38,18 @@
 </style>
 </head>
 <body>
-<div class="announcement">COMPLIMENTARY DELIVERY ON SELECT ORDERS · DISCOVER THE LUMINA EDIT</div>
+<div class="announcement" id="announcement">COMPLIMENTARY DELIVERY ON SELECT ORDERS · DISCOVER THE LUMINA EDIT</div>
 
 <header>
   <div class="wrap head">
-    <div class="brand">LUMINA<small>CURATED LIVING</small></div>
+    <div class="brand">LUMINA<small id="brand-sub">CURATED LIVING</small></div>
     <nav class="nav">
       <a href="#catalogue">SHOP ALL</a>
       <a href="#catalogue">COLLECTIONS</a>
       <a href="#about">OUR STORY</a>
     </nav>
     <div class="actions">
-      <select id="language-selector">
+      <select id="language-selector" aria-label="Language">
         <option value="en">English</option>
         <option value="am">አማርኛ</option>
         <option value="om">Afaan Oromo</option>
@@ -55,6 +57,8 @@
         <option value="fr">Français</option>
         <option value="es">Español</option>
         <option value="zh">中文</option>
+        <option value="sw">Kiswahili</option>
+        <option value="de">Deutsch</option>
       </select>
       <button class="cart-btn" onclick="openCart()">BAG <span id="bag-count">0</span></button>
     </div>
@@ -62,246 +66,611 @@
 </header>
 
 <main class="wrap">
-<section class="hero"><div><div class="eyebrow">THE LUMINA COLLECTION</div><h1>Considered pieces.<br>Elevated everyday.</h1><p>Discover a thoughtful edit of fashion, accessories, beauty, technology and home essentials — selected to bring a little more beauty to every day.</p><a class="dark-link" href="#catalogue">EXPLORE THE COLLECTION</a></div><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85" alt="Curated fashion collection"></section>
-<section id="catalogue"><div class="section-head"><div><div class="eyebrow">SHOP THE EDIT</div><h2>Featured pieces</h2></div><div class="tools"><input class="search" id="search" placeholder="Search products..." oninput="renderProducts()"></div></div>
-<div class="filters" id="filters"></div><div class="grid" id="products"></div></section>
-</main><footer id="about">LUMINA · ELEGANCE IN EVERY CHOICE · PRICES DISPLAYED IN ETHIOPIAN BIRR (ETB)</footer>
-<div class="overlay" id="overlay" onclick="closeCart()"></div><aside class="drawer" id="drawer" aria-label="Shopping cart"><div class="drawer-head"><h2>Your bag</h2><button class="close" onclick="closeCart()" aria-label="Close cart">×</button></div><div class="cart-items" id="cart-items"></div><div class="cart-foot"><div class="total-line"><span>Subtotal</span><strong id="subtotal">ETB 0</strong></div><p class="note">Delivery and any applicable fees are calculated separately. This is a demo cart; checkout and payment are not connected yet.</p><button class="checkout" onclick="demoCheckout()">CONTINUE TO CHECKOUT</button></div></aside>
+  <section class="hero">
+    <div>
+      <div class="eyebrow" id="hero-eyebrow">THE LUMINA COLLECTION</div>
+      <h1 id="hero-title">Considered pieces.<br>Elevated everyday.</h1>
+      <p id="hero-intro">Discover a thoughtful edit of fashion, accessories, beauty, technology and home essentials — selected to bring a little more beauty to every day.</p>
+      <a class="dark-link" id="hero-cta" href="#catalogue">EXPLORE THE COLLECTION</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85" alt="Curated fashion collection">
+  </section>
+
+  <section id="catalogue">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow" id="shop-eyebrow">SHOP THE EDIT</div>
+        <h2 id="featured-title">Featured pieces</h2>
+      </div>
+      <div class="tools">
+        <input class="search" id="search" placeholder="Search products..." oninput="renderProducts()">
+      </div>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="products"></div>
+  </section>
+</main>
+
+<footer id="about">LUMINA · ELEGANCE IN EVERY CHOICE · PRICES DISPLAYED IN ETHIOPIAN BIRR (ETB)</footer>
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+  <div class="drawer-head">
+    <h2 id="bag-heading">Your bag</h2>
+    <button class="close" onclick="closeCart()" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart-items" id="cart-items"></div>
+  <div class="cart-foot">
+    <div class="total-line">
+      <span id="subtotal-label">Subtotal</span>
+      <strong id="subtotal">ETB 0</strong>
+    </div>
+    <p class="note" id="cart-note">Delivery and any applicable fees are calculated separately. This is a demo cart; checkout and payment are not connected yet.</p>
+    <button class="checkout" id="checkout-btn" onclick="demoCheckout()">CONTINUE TO CHECKOUT</button>
+  </div>
+</aside>
 
 <div class="checkout-modal" id="checkout-modal">
- <div class="checkout-panel">
-  <div class="checkout-top"><h2>Secure checkout</h2><button class="close" onclick="closeCheckout()" aria-label="Close checkout">×</button></div>
-  <div id="checkout-content">
-   <form id="checkout-form" onsubmit="submitOrder(event)">
-    <div class="checkout-body">
-     <section class="checkout-form">
-      <div class="eyebrow">YOUR DETAILS</div><h3>Delivery information</h3>
-      <div class="field"><label for="customer-name">Full name *</label><input id="customer-name" name="name" autocomplete="name" required maxlength="100" placeholder="Your full name"></div>
-      <div class="field-row">
-       <div class="field"><label for="customer-phone">Phone number *</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" required maxlength="25" placeholder="+251 ..."></div>
-       <div class="field"><label for="customer-city">City *</label><input id="customer-city" name="city" required maxlength="70" placeholder="e.g. Addis Ababa"></div>
-      </div>
-      <div class="field"><label for="customer-address">Delivery address *</label><textarea id="customer-address" name="address" required maxlength="350" placeholder="Area, street, building or delivery instructions"></textarea></div>
-      <div class="field"><label for="customer-note">Order note (optional)</label><textarea id="customer-note" name="note" maxlength="300" placeholder="Any additional delivery notes"></textarea></div>
-      <div class="eyebrow" style="margin:24px 0 10px">PAYMENT PREFERENCE</div>
-      <div class="payment-options">
-       <label class="payment-option"><input type="radio" name="payment" value="Cash on delivery" checked> Cash on delivery (demo)</label>
-       <label class="payment-option"><input type="radio" name="payment" value="Telebirr — setup required"> Telebirr (integration required)</label>
-       <label class="payment-option"><input type="radio" name="payment" value="Bank transfer — setup required"> Bank transfer (details to be provided)</label>
-      </div>
-      <button class="place-order" type="submit">PLACE DEMO ORDER</button>
-      <p class="checkout-disclaimer">Demo only: this form does not send your information, create a real order, or collect payment. Do not enter sensitive payment details.</p>
-     </section>
-     <aside class="order-summary"><h3>Order summary</h3><div class="summary-box" id="checkout-summary"></div></aside>
+  <div class="checkout-panel">
+    <div class="checkout-top">
+      <h2 id="checkout-heading">Secure checkout</h2>
+      <button class="close" onclick="closeCheckout()" aria-label="Close checkout">×</button>
     </div>
-   </form>
+    <div id="checkout-content">
+      <form id="checkout-form" onsubmit="submitOrder(event)">
+        <div class="checkout-body">
+          <section class="checkout-form">
+            <div class="eyebrow" id="details-eyebrow">YOUR DETAILS</div>
+            <h3 id="delivery-heading">Delivery information</h3>
+            <div class="field">
+              <label for="customer-name" id="label-name">Full name *</label>
+              <input id="customer-name" name="name" autocomplete="name" required maxlength="100" placeholder="Your full name">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="customer-phone" id="label-phone">Phone number *</label>
+                <input id="customer-phone" name="phone" type="tel" autocomplete="tel" required maxlength="25" placeholder="+251 ...">
+              </div>
+              <div class="field">
+                <label for="customer-city" id="label-city">City *</label>
+                <input id="customer-city" name="city" required maxlength="70" placeholder="e.g. Addis Ababa">
+              </div>
+            </div>
+            <div class="field">
+              <label for="customer-address" id="label-address">Delivery address *</label>
+              <textarea id="customer-address" name="address" required maxlength="350" placeholder="Area, street, building or delivery instructions"></textarea>
+            </div>
+            <div class="field">
+              <label for="customer-note" id="label-note">Order note (optional)</label>
+              <textarea id="customer-note" name="note" maxlength="300" placeholder="Any additional delivery notes"></textarea>
+            </div>
+            <div class="eyebrow" id="payment-eyebrow" style="margin:24px 0 10px">PAYMENT PREFERENCE</div>
+            <div class="payment-options">
+              <label class="payment-option"><input type="radio" name="payment" value="Cash on delivery" checked> <span id="pay-cod">Cash on delivery (demo)</span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="Telebirr — setup required"> <span id="pay-telebirr">Telebirr (integration required)</span></label>
+              <label class="payment-option"><input type="radio" name="payment" value="Bank transfer — setup required"> <span id="pay-bank">Bank transfer (details to be provided)</span></label>
+            </div>
+            <button class="place-order" id="place-order-btn" type="submit">PLACE DEMO ORDER</button>
+            <p class="checkout-disclaimer" id="checkout-disclaimer">Demo only: this form does not send your information, create a real order, or collect payment. Do not enter sensitive payment details.</p>
+          </section>
+          <aside class="order-summary">
+            <h3 id="summary-heading">Order summary</h3>
+            <div class="summary-box" id="checkout-summary"></div>
+          </aside>
+        </div>
+      </form>
+    </div>
+    <div class="confirmation" id="order-confirmation">
+      <div class="eyebrow" id="thanks-eyebrow">THANK YOU</div>
+      <h2 id="thanks-heading">Your demo order is ready.</h2>
+      <p id="confirmation-message">This is a preview only. No real order has been placed and no payment has been taken.</p>
+      <button class="place-order" id="continue-shopping-btn" onclick="finishDemoOrder()">CONTINUE SHOPPING</button>
+    </div>
   </div>
-  <div class="confirmation" id="order-confirmation">
-   <div class="eyebrow">THANK YOU</div><h2>Your demo order is ready.</h2>
-   <p id="confirmation-message">This is a preview only. No real order has been placed and no payment has been taken.</p>
-   <button class="place-order" onclick="finishDemoOrder()">CONTINUE SHOPPING</button>
-  </div>
- </div>
 </div>
 
 <script>
-const products=[
-{id:1,name:"Linen Tailored Shirt",cat:"Fashion",price:2850,img:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=80"},
-{id:2,name:"Classic Everyday Dress",cat:"Fashion",price:4200,img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"},
-{id:3,name:"Leather Crossbody Bag",cat:"Shoes & Bags",price:5600,img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80"},
-{id:4,name:"Minimal Leather Sneakers",cat:"Shoes & Bags",price:6800,img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"},
-{id:5,name:"Daily Glow Skincare Set",cat:"Beauty",price:1950,img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
-{id:6,name:"Botanical Face Serum",cat:"Beauty",price:1450,img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80"},
-{id:7,name:"Wireless Headphones",cat:"Electronics",price:7900,img:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80"},
-{id:8,name:"Smart Everyday Watch",cat:"Electronics",price:9800,img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80"},
-{id:9,name:"Sculptural Ceramic Vase",cat:"Home & Living",price:1750,img:"https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=80"},
-{id:10,name:"Soft Woven Throw",cat:"Home & Living",price:3200,img:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80"},
-{id:11,name:"Classic Gold-Tone Watch",cat:"Accessories",price:6200,img:"https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=700&q=80"},
-{id:12,name:"Everyday Sunglasses",cat:"Accessories",price:2300,img:"https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80"}
+const products = [
+  {id:1, name:"Linen Tailored Shirt", cat:"Fashion", price:2850, img:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=80"},
+  {id:2, name:"Classic Everyday Dress", cat:"Fashion", price:4200, img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"},
+  {id:3, name:"Leather Crossbody Bag", cat:"Shoes & Bags", price:5600, img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80"},
+  {id:4, name:"Minimal Leather Sneakers", cat:"Shoes & Bags", price:6800, img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"},
+  {id:5, name:"Daily Glow Skincare Set", cat:"Beauty", price:1950, img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
+  {id:6, name:"Botanical Face Serum", cat:"Beauty", price:1450, img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80"},
+  {id:7, name:"Wireless Headphones", cat:"Electronics", price:7900, img:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80"},
+  {id:8, name:"Smart Everyday Watch", cat:"Electronics", price:9800, img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80"},
+  {id:9, name:"Sculptural Ceramic Vase", cat:"Home & Living", price:1750, img:"https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=80"},
+  {id:10, name:"Soft Woven Throw", cat:"Home & Living", price:3200, img:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80"},
+  {id:11, name:"Classic Gold-Tone Watch", cat:"Accessories", price:6200, img:"https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=700&q=80"},
+  {id:12, name:"Everyday Sunglasses", cat:"Accessories", price:2300, img:"https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80"},
+  {id:13, name:"Scented Soy Candle", cat:"Home & Living", price:1650, img:"https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQsNeOQV6gv3ckxg_-5c8ZbK58DARvHi_cosI_LxNPnwq9quTgG3EDT8da_8L5PwRXJaWs_Hz8mxkD6wZs"},
+  {id:14, name:"Minimal Leather Card Wallet", cat:"Accessories", price:2400, img:"https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQlLEdMlshnmDmzoZ9zQEBPRzd5FZJcDG01rGDOorWzz0s-yp0zR5DG2G-GHtL6IF7qHphJl2UROIxNMX4"},
+  {id:15, name:"Handmade Ceramic Cup Set", cat:"Home & Living", price:2100, img:"https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTom4jN_JZ-l6hFD3rQdJft2TfoBWW2uzq_OPypLZAYKwo3LT6UlEUZlHEc9tj1sGe3yZ-zKAItbO0KRU8"},
+  {id:16, name:"Linen Throw Pillow", cat:"Home & Living", price:1850, img:"https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS9JlIG7DyVbAw--pEPjyqxJ5sKUI8u7Qz0FNdIFN2ntG2vvwKYUq06Jd9KZII7NvGQdH6FYvZhN4s9XIQ"}
 ];
-const categories=["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories"];
-let active="All",cart=JSON.parse(localStorage.getItem("luminaCart")||"{}");
-const money=n=>"ETB "+Number(n).toLocaleString("en-US");
 
-function renderFilters(){
-  const lang = document.getElementById("language-selector").value;
+const categories = ["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories"];
 
-  const categoryTranslations = {
-    en: ["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories"],
-    am: ["ሁሉም","ፋሽን","ጫማ እና ቦርሳ","ውበት","ኤሌክትሮኒክስ","ቤት እና ኑሮ","መለዋወጫዎች"],
-    om: ["Hunda","Faashinii","Kophee fi Boorsaa","Bareedina","Elektirooniksii","Mana fi Jireenya","Miidhagina"],
-    ar: ["الكل","الأزياء","الأحذية والحقائب","الجمال","الإلكترونيات","المنزل والمعيشة","الإكسسوارات"],
-    fr: ["Tout","Mode","Chaussures et sacs","Beauté","Électronique","Maison et déco","Accessoires"],
-    es: ["Todo","Moda","Zapatos y bolsos","Belleza","Electrónica","Hogar y vida","Accesorios"],
-    zh: ["全部","时尚","鞋包","美妆","电子产品","家居生活","配饰"]
-  };
+const categoryTranslations = {
+  en: ["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories"],
+  am: ["ሁሉም","ፋሽን","ጫማ እና ቦርሳ","ውበት","ኤሌክትሮኒክስ","ቤት እና ኑሮ","መለዋወጫዎች"],
+  om: ["Hunda","Faashinii","Kophee fi Boorsaa","Bareedina","Elektirooniksii","Mana fi Jireenya","Miidhagina"],
+  ar: ["الكل","الأزياء","الأحذية والحقائب","الجمال","الإلكترونيات","المنزل والمعيشة","الإكسسوارات"],
+  fr: ["Tout","Mode","Chaussures et sacs","Beauté","Électronique","Maison et déco","Accessoires"],
+  es: ["Todo","Moda","Zapatos y bolsos","Belleza","Electrónica","Hogar y vida","Accesorios"],
+  zh: ["全部","时尚","鞋包","美妆","电子产品","家居生活","配饰"],
+  sw: ["Zote","Mitindo","Viatu na Mikoba","Urembo","Elektroniki","Nyumbani na Maisha","Vifaa"],
+  de: ["Alle","Mode","Schuhe & Taschen","Beauty","Elektronik","Wohnen & Leben","Accessoires"]
+};
 
+const translations = {
+  en: {
+    brandSub:"CURATED LIVING", announcement:"COMPLIMENTARY DELIVERY ON SELECT ORDERS · DISCOVER THE LUMINA EDIT",
+    heroEyebrow:"THE LUMINA COLLECTION", heroCta:"EXPLORE THE COLLECTION", shopEyebrow:"SHOP THE EDIT",
+    bagHeading:"Your bag", checkoutHeading:"Secure checkout", detailsEyebrow:"YOUR DETAILS",
+    paymentEyebrow:"PAYMENT PREFERENCE", summaryHeading:"Order summary", thanksEyebrow:"THANK YOU",
+    continueShopping:"CONTINUE SHOPPING", emptySub:"Discover something beautiful in our collection.",
+    noProducts:"No products found. Try another search.",
+    cartNote:"Delivery and any applicable fees are calculated separately. This is a demo cart; checkout and payment are not connected yet.",
+    deliveryNote:"Delivery fee is not included and will be confirmed separately.",
+    disclaimer:"Demo only: this form does not send your information, create a real order, or collect payment. Do not enter sensitive payment details.",
+    cod:"Cash on delivery (demo)", telebirr:"Telebirr (integration required)", bank:"Bank transfer (details to be provided)",
+    footer:"LUMINA · ELEGANCE IN EVERY CHOICE · PRICES DISPLAYED IN ETHIOPIAN BIRR (ETB)",
+    shop:"SHOP ALL", collections:"COLLECTIONS", story:"OUR STORY",
+    bag:"BAG", search:"Search products...", add:"ADD TO BAG",
+    hero:"Considered pieces. Elevated everyday.",
+    intro:"Discover a thoughtful edit of fashion, accessories, beauty, technology and home essentials.",
+    featured:"Featured pieces", checkout:"CONTINUE TO CHECKOUT",
+    empty:"Your bag is currently empty.", remove:"Remove",
+    subtotal:"Subtotal", delivery:"Delivery information",
+    name:"Full name", phone:"Phone number", city:"City",
+    address:"Delivery address", note:"Order note",
+    payment:"PAYMENT PREFERENCE", place:"PLACE DEMO ORDER",
+    thanks:"Your demo order is ready."
+  },
+  am: {
+    brandSub:"የተመረጠ ኑሮ", announcement:"በተመረጡ ትዕዛዞች ነፃ ማድረስ · የሉሚና ስብስብን ያግኙ",
+    heroEyebrow:"የሉሚና ስብስብ", heroCta:"ስብስቡን ይመልከቱ", shopEyebrow:"የተመረጡትን ይግዙ",
+    bagHeading:"የእርስዎ ቦርሳ", checkoutHeading:"ደህንነቱ የተጠበቀ ክፍያ", detailsEyebrow:"የእርስዎ መረጃ",
+    paymentEyebrow:"የክፍያ ምርጫ", summaryHeading:"የትዕዛዝ ማጠቃለያ", thanksEyebrow:"አመሰግናለሁ",
+    continueShopping:"ግብይት ይቀጥሉ", emptySub:"ከስብስባችን የሚያምር ነገር ያግኙ።",
+    noProducts:"ምንም ምርት አልተገኘም። ሌላ ፍለጋ ይሞክሩ።",
+    cartNote:"የማድረሻ እና ተፈላጊ ክፍያዎች ለየት ብለው ይሰላሉ። ይህ የሙከራ ቦርሳ ነው፤ ክፍያ ገና አልተገናኘም።",
+    deliveryNote:"የማድረሻ ክፍያ አልተካተተም እና በተናጠል ይረጋገጣል።",
+    disclaimer:"ለሙከራ ብቻ፡ ይህ ቅጽ መረጃዎን አይልክም፣ እውነተኛ ትዕዛዝ አይፈጥርም ወይም ክፍያ አይሰበስብም።",
+    cod:"በማድረስ ጊዜ ጥሬ ገንዘብ (ሙከራ)", telebirr:"ቴሌብር (ማቀናበር ያስፈልጋል)", bank:"የባንክ ዝውውር (ዝርዝር ይቀርባል)",
+    footer:"ሉሚና · በእያንዳንዱ ምርጫ ውበት · ዋጋዎች በኢትዮጵያ ብር (ETB)",
+    shop:"ሁሉንም ይግዙ", collections:"ስብስቦች", story:"ስለ እኛ",
+    bag:"ቦርሳ", search:"ምርቶችን ይፈልጉ...", add:"ወደ ቦርሳ ጨምር",
+    hero:"የተመረጡ ምርቶች። የተለየ ውበት።",
+    intro:"ፋሽን፣ መለዋወጫዎች፣ የውበት ምርቶች፣ ቴክኖሎጂ እና የቤት ዕቃዎችን ያግኙ።",
+    featured:"ተመራጭ ምርቶች", checkout:"ወደ ክፍያ ይቀጥሉ",
+    empty:"ቦርሳዎ ባዶ ነው።", remove:"አስወግድ",
+    subtotal:"ንዑስ ድምር", delivery:"የማድረሻ መረጃ",
+    name:"ሙሉ ስም", phone:"ስልክ ቁጥር", city:"ከተማ",
+    address:"የማድረሻ አድራሻ", note:"የትዕዛዝ ማስታወሻ",
+    payment:"የክፍያ ምርጫ", place:"የሙከራ ትዕዛዝ ያስገቡ",
+    thanks:"የሙከራ ትዕዛዝዎ ዝግጁ ነው።"
+  },
+  om: {
+    brandSub:"JIREENYA FILATAMAA", announcement:"AJAAJAA FILATAMORRAA GEJJIBNI BILISA · KUUSA LUMINA ARGADHU",
+    heroEyebrow:"KUUSA LUMINA", heroCta:"KUUSA QORADHU", shopEyebrow:"FILANNOO BITADHU",
+    bagHeading:"Boorsaa kee", checkoutHeading:"Kaffaltii eegamaa", detailsEyebrow:"ODEEFFANNOO KEE",
+    paymentEyebrow:"FILANNOO KAFFALTII", summaryHeading:"Cuunfaa ajajaa", thanksEyebrow:"GALATOOMI",
+    continueShopping:"BITUU ITTI FUFI", emptySub:"Kuusa keenya keessaa waan bareedaa argadhu.",
+    noProducts:"Oomishni hin argamne. Barbaacha biraa yaali.",
+    cartNote:"Kaffaltiin geejjibaa addatti ni shallagama. Kun boorsaa yaalii ti; kaffaltiin hin hidhamne.",
+    deliveryNote:"Kaffaltiin geejjibaa hin dabalatamne; addatti ni mirkaneeffama.",
+    disclaimer:"Yaaliif qofa: unkaan kun odeeffannoo hin ergu, ajajaa dhugaa hin uumu, kaffaltii hin fuudhu.",
+    cod:"Yeroo geejjibaa maallaqa callaa (yaalii)", telebirr:"Telebirr (qindeessuu barbaada)", bank:"Baankiin dabarsuu (ibsi ni kennama)",
+    footer:"LUMINA · FILANNOO HUNDA KEESSATTI BAREEDINA · GATII BIRRII ITOOPHIYAAN (ETB)",
+    shop:"HUNDAA BITADHU", collections:"WALITTI QABAMOOTA", story:"SEENAA KEENYA",
+    bag:"BOORSAA", search:"Oomisha barbaadi...", add:"BOORSAA KEESSATTI DABALI",
+    hero:"Filannoo bareedaa. Jireenya guyyaa guyyaa.",
+    intro:"Faashinii, meeshaalee miidhaginaa, teeknooloojii fi meeshaalee mana keessaa argadhu.",
+    featured:"Oomisha filataman", checkout:"KAFALTIITTI ITTI FUFI",
+    empty:"Boorsaan kee duwwaa dha.", remove:"Haqi",
+    subtotal:"Waliigala xiqqaa", delivery:"Odeeffannoo geejjibaa",
+    name:"Maqaa guutuu", phone:"Lakkoofsa bilbilaa", city:"Magaalaa",
+    address:"Teessoo geejjibaa", note:"Yaadannoo ajajaa",
+    payment:"FILANNOO KAFFALTII", place:"AJAAJAA YAALII GALCHI",
+    thanks:"Ajajni yaalii kee qophaa'eera."
+  },
+  ar: {
+    brandSub:"حياة منتقاة", announcement:"توصيل مجاني على طلبات مختارة · اكتشف مجموعة لومينا",
+    heroEyebrow:"مجموعة لومينا", heroCta:"استكشف المجموعة", shopEyebrow:"تسوق المختارات",
+    bagHeading:"حقيبتك", checkoutHeading:"إتمام الطلب", detailsEyebrow:"بياناتك",
+    paymentEyebrow:"طريقة الدفع", summaryHeading:"ملخص الطلب", thanksEyebrow:"شكراً لك",
+    continueShopping:"متابعة التسوق", emptySub:"اكتشف شيئاً جميلاً في مجموعتنا.",
+    noProducts:"لم يتم العثور على منتجات. جرّب بحثاً آخر.",
+    cartNote:"يتم احتساب رسوم التوصيل وأي رسوم أخرى بشكل منفصل. هذه سلة تجريبية والدفع غير متصل بعد.",
+    deliveryNote:"رسوم التوصيل غير مشمولة وسيتم تأكيدها بشكل منفصل.",
+    disclaimer:"للعرض التجريبي فقط: هذا النموذج لا يرسل بياناتك ولا ينشئ طلباً حقيقياً ولا يجمع مدفوعات.",
+    cod:"الدفع عند الاستلام (تجريبي)", telebirr:"تيلي بير (يتطلب إعداداً)", bank:"تحويل بنكي (سيتم تزويد التفاصيل)",
+    footer:"لومينا · أناقة في كل اختيار · الأسعار بالبير الإثيوبي (ETB)",
+    shop:"تسوق الكل", collections:"المجموعات", story:"قصتنا",
+    bag:"الحقيبة", search:"ابحث عن المنتجات...", add:"أضف إلى الحقيبة",
+    hero:"قطع مختارة. أناقة يومية.",
+    intro:"اكتشف الأزياء والإكسسوارات والجمال والتكنولوجيا ومنتجات المنزل.",
+    featured:"منتجات مميزة", checkout:"متابعة إلى الدفع",
+    empty:"حقيبتك فارغة حاليا.", remove:"إزالة",
+    subtotal:"المجموع الفرعي", delivery:"معلومات التوصيل",
+    name:"الاسم الكامل", phone:"رقم الهاتف", city:"المدينة",
+    address:"عنوان التوصيل", note:"ملاحظة الطلب",
+    payment:"طريقة الدفع", place:"تأكيد الطلب التجريبي",
+    thanks:"طلبك التجريبي جاهز."
+  },
+  fr: {
+    brandSub:"ART DE VIVRE", announcement:"LIVRAISON OFFERTE SUR UNE SÉLECTION · DÉCOUVREZ LUMINA",
+    heroEyebrow:"COLLECTION LUMINA", heroCta:"EXPLORER LA COLLECTION", shopEyebrow:"LA SÉLECTION",
+    bagHeading:"Votre panier", checkoutHeading:"Paiement sécurisé", detailsEyebrow:"VOS COORDONNÉES",
+    paymentEyebrow:"MODE DE PAIEMENT", summaryHeading:"Récapitulatif", thanksEyebrow:"MERCI",
+    continueShopping:"CONTINUER MES ACHATS", emptySub:"Découvrez une belle pièce dans notre collection.",
+    noProducts:"Aucun produit trouvé. Essayez une autre recherche.",
+    cartNote:"La livraison et les frais éventuels sont calculés séparément. Panier de démonstration non connecté.",
+    deliveryNote:"Les frais de livraison ne sont pas inclus et seront confirmés séparément.",
+    disclaimer:"Démo uniquement : ce formulaire n'envoie pas vos données, ne crée pas de commande réelle et ne prélève rien.",
+    cod:"Paiement à la livraison (démo)", telebirr:"Telebirr (intégration requise)", bank:"Virement bancaire (coordonnées à fournir)",
+    footer:"LUMINA · L'ÉLÉGANCE AU QUOTIDIEN · PRIX EN BIRR ÉTHIOPIEN (ETB)",
+    shop:"TOUT ACHETER", collections:"COLLECTIONS", story:"NOTRE HISTOIRE",
+    bag:"PANIER", search:"Rechercher des produits...", add:"AJOUTER AU PANIER",
+    hero:"Des pièces choisies. Une élégance quotidienne.",
+    intro:"Découvrez la mode, les accessoires, la beauté, la technologie et la maison.",
+    featured:"Articles sélectionnés", checkout:"PASSER À LA CAISSE",
+    empty:"Votre panier est vide.", remove:"Supprimer",
+    subtotal:"Sous-total", delivery:"Informations de livraison",
+    name:"Nom complet", phone:"Téléphone", city:"Ville",
+    address:"Adresse de livraison", note:"Note de commande",
+    payment:"MODE DE PAIEMENT", place:"COMMANDER (DÉMO)",
+    thanks:"Votre commande de démonstration est prête."
+  },
+  es: {
+    brandSub:"VIDA CURADA", announcement:"ENVÍO GRATIS EN PEDIDOS SELECCIONADOS · DESCUBRE LUMINA",
+    heroEyebrow:"COLECCIÓN LUMINA", heroCta:"EXPLORAR LA COLECCIÓN", shopEyebrow:"SELECCIÓN DESTACADA",
+    bagHeading:"Tu bolsa", checkoutHeading:"Pago seguro", detailsEyebrow:"TUS DATOS",
+    paymentEyebrow:"MÉTODO DE PAGO", summaryHeading:"Resumen del pedido", thanksEyebrow:"GRACIAS",
+    continueShopping:"SEGUIR COMPRANDO", emptySub:"Descubre algo especial en nuestra colección.",
+    noProducts:"No se encontraron productos. Prueba otra búsqueda.",
+    cartNote:"El envío y otros cargos se calculan por separado. Carrito de demostración sin pasarela de pago.",
+    deliveryNote:"El envío no está incluido y se confirmará por separado.",
+    disclaimer:"Solo demostración: este formulario no envía tus datos, no crea un pedido real ni cobra pagos.",
+    cod:"Contra entrega (demo)", telebirr:"Telebirr (requiere integración)", bank:"Transferencia bancaria (datos por confirmar)",
+    footer:"LUMINA · ELEGANCIA EN CADA ELECCIÓN · PRECIOS EN BIRR ETÍOPE (ETB)",
+    shop:"VER TODO", collections:"COLECCIONES", story:"NUESTRA HISTORIA",
+    bag:"BOLSA", search:"Buscar productos...", add:"AÑADIR A LA BOLSA",
+    hero:"Piezas seleccionadas. Elegancia diaria.",
+    intro:"Descubre moda, accesorios, belleza, tecnología y artículos para el hogar.",
+    featured:"Productos destacados", checkout:"CONTINUAR AL PAGO",
+    empty:"Tu bolsa está vacía.", remove:"Eliminar",
+    subtotal:"Subtotal", delivery:"Información de entrega",
+    name:"Nombre completo", phone:"Teléfono", city:"Ciudad",
+    address:"Dirección de entrega", note:"Nota del pedido",
+    payment:"MÉTODO DE PAGO", place:"REALIZAR PEDIDO DE PRUEBA",
+    thanks:"Tu pedido de prueba está listo."
+  },
+  zh: {
+    brandSub:"精选生活", announcement:"部分订单享免运费 · 探索 LUMINA 精选",
+    heroEyebrow:"LUMINA 系列", heroCta:"浏览系列", shopEyebrow:"编辑精选",
+    bagHeading:"您的购物袋", checkoutHeading:"安全结账", detailsEyebrow:"您的信息",
+    paymentEyebrow:"付款方式", summaryHeading:"订单摘要", thanksEyebrow:"感谢您",
+    continueShopping:"继续购物", emptySub:"在系列中发现心仪好物。",
+    noProducts:"未找到相关商品，请尝试其他搜索词。",
+    cartNote:"运费及相关费用另计。此为演示购物袋，尚未接入结账与支付。",
+    deliveryNote:"不包含运费，运费将另行确认。",
+    disclaimer:"仅为演示：此表单不会发送您的信息、生成真实订单或收取款项，请勿输入敏感支付信息。",
+    cod:"货到付款（演示）", telebirr:"Telebirr（需接入配置）", bank:"银行转账（待提供账户信息）",
+    footer:"LUMINA · 优雅日常之选 · 价格以埃塞俄比亚比尔（ETB）显示",
+    shop:"全部商品", collections:"系列", story:"品牌故事",
+    bag:"购物袋", search:"搜索商品...", add:"加入购物袋",
+    hero:"精选好物，提升日常品质。",
+    intro:"探索时尚、配饰、美妆、科技和家居用品。",
+    featured:"精选商品", checkout:"继续结账",
+    empty:"购物袋目前为空。", remove:"删除",
+    subtotal:"小计", delivery:"配送信息",
+    name:"姓名", phone:"电话号码", city:"城市",
+    address:"配送地址", note:"订单备注",
+    payment:"付款方式", place:"提交演示订单",
+    thanks:"您的演示订单已准备就绪。"
+  },
+  sw: {
+    brandSub:"MAISHA TEULE", announcement:"USAFIRISHAJI BURE KWA ODA ZILIZOCHAGULIWA · GUNDUA LUMINA",
+    heroEyebrow:"MKUSANYIKO WA LUMINA", heroCta:"CHUNGUZA MKUSANYIKO", shopEyebrow:"CHAGUO ZILIZOTEULIWA",
+    bagHeading:"Mfuko wako", checkoutHeading:"Malipo salama", detailsEyebrow:"TAARIFA ZAKO",
+    paymentEyebrow:"NJIA YA MALIPO", summaryHeading:"Muhtasari wa oda", thanksEyebrow:"ASANTE",
+    continueShopping:"ENDELEA KUNUNUA", emptySub:"Gundua kitu kizuri katika mkusanyiko wetu.",
+    noProducts:"Hakuna bidhaa zilizopatikana. Jaribu utafutaji mwingine.",
+    cartNote:"Usafirishaji na ada nyingine huhesabiwa kando. Hiki ni kikapu cha majaribio kisichounganishwa na malipo.",
+    deliveryNote:"Gharama ya usafirishaji haijajumuishwa na itathibitishwa kando.",
+    disclaimer:"Kwa majaribio pekee: fomu hii haitumi taarifa zako, haitengenezi oda halisi, wala haikusanyi malipo.",
+    cod:"Malipo wakati wa kupokea (majaribio)", telebirr:"Telebirr (inahitaji kuunganishwa)", bank:"Uhamisho wa benki (maelezo yatatolewa)",
+    footer:"LUMINA · UREMBO KATIKA KILA CHAGUO · BEI KWA BIRR YA ETHIOPIA (ETB)",
+    shop:"NUNUA ZOTE", collections:"MIKUSANYIKO", story:"HISTORIA YETU",
+    bag:"MFUKO", search:"Tafuta bidhaa...", add:"WEKA Kwenye Mfuko",
+    hero:"Bidhaa zilizochaguliwa. Ubora wa kila siku.",
+    intro:"Gundua mitindo, vifaa, urembo, teknolojia na mahitaji ya nyumbani.",
+    featured:"Bidhaa maalum", checkout:"ENDELEA KULIPA",
+    empty:"Mfuko wako hauna kitu kwa sasa.", remove:"Ondoa",
+    subtotal:"Jumla ndogo", delivery:"Taarifa za usafirishaji",
+    name:"Jina kamili", phone:"Nambari ya simu", city:"Jiji",
+    address:"Anwani ya usafirishaji", note:"Maelezo ya oda",
+    payment:"NJIA YA MALIPO", place:"WEKA ODA YA MAJARIBIO",
+    thanks:"Oda yako ya majaribio iko tayari."
+  },
+  de: {
+    brandSub:"KURATIERTES LEBEN", announcement:"KOSTENLOSE LIEFERUNG AUF AUSGEWÄHLTE BESTELLUNGEN · LUMINA ENTDECKEN",
+    heroEyebrow:"DIE LUMINA KOLLEKTION", heroCta:"KOLLEKTION ENTDECKEN", shopEyebrow:"AUSGEWÄHLTE STÜCKE",
+    bagHeading:"Deine Tasche", checkoutHeading:"Sicherer Checkout", detailsEyebrow:"DEINE ANGABEN",
+    paymentEyebrow:"ZAHLUNGSWUNSCH", summaryHeading:"Bestellübersicht", thanksEyebrow:"DANKE",
+    continueShopping:"WEITER EINKAUFEN", emptySub:"Entdecke etwas Besonderes in unserer Kollektion.",
+    noProducts:"Keine Produkte gefunden. Versuche eine andere Suche.",
+    cartNote:"Versand und eventuelle Gebühren werden separat berechnet. Dies ist ein Demo-Warenkorb ohne Zahlungsanbindung.",
+    deliveryNote:"Versandkosten sind nicht enthalten und werden separat bestätigt.",
+    disclaimer:"Nur Demo: Dieses Formular sendet keine Daten, erstellt keine echte Bestellung und zieht kein Geld ein.",
+    cod:"Nachnahme / Bar bei Lieferung (Demo)", telebirr:"Telebirr (Integration erforderlich)", bank:"Banküberweisung (Details folgen)",
+    footer:"LUMINA · STIL IN JEDER WAHL · PREISE IN ÄTHIOPISCHEN BIRR (ETB)",
+    shop:"ALLE PRODUKTE", collections:"KOLLEKTIONEN", story:"UNSERE GESCHICHTE",
+    bag:"TASCHE", search:"Produkte suchen...", add:"IN DIE TASCHE",
+    hero:"Ausgewählte Stücke. Stilvoller Alltag.",
+    intro:"Entdecke Mode, Accessoires, Beauty, Technik und Wohnaccessoires.",
+    featured:"Ausgewählte Stücke", checkout:"ZUR KASSE GEHEN",
+    empty:"Deine Tasche ist derzeit leer.", remove:"Entfernen",
+    subtotal:"Zwischensumme", delivery:"Lieferinformationen",
+    name:"Vollständiger Name", phone:"Telefonnummer", city:"Stadt",
+    address:"Lieferadresse", note:"Bestellnotiz",
+    payment:"ZAHLUNGSWUNSCH", place:"DEMO-BESTELLUNG AUFGEBEN",
+    thanks:"Deine Demo-Bestellung ist bereit."
+  }
+};
+
+let active = "All";
+let cart = JSON.parse(localStorage.getItem("luminaCart") || "{}");
+const money = n => "ETB " + Number(n).toLocaleString("en-US");
+
+function getLang() {
+  return document.getElementById("language-selector").value || "en";
+}
+
+function getTranslatedCategory(cat, lang = getLang()) {
+  const idx = categories.indexOf(cat);
   const names = categoryTranslations[lang] || categoryTranslations.en;
+  return idx >= 0 ? (names[idx] || cat) : cat;
+}
 
-  document.getElementById("filters").innerHTML = categories.map((c,i) =>
-    `<button class="${active===c?"active":""}" onclick="setCategory('${c}')">${names[i] || c}</button>`
+function renderFilters() {
+  const lang = getLang();
+  const names = categoryTranslations[lang] || categoryTranslations.en;
+  document.getElementById("filters").innerHTML = categories.map((c, i) =>
+    `<button class="${active === c ? "active" : ""}" onclick="setCategory('${c}')">${names[i] || c}</button>`
   ).join("");
 }
 
-function setCategory(c){active=c;renderFilters();renderProducts()}
-function renderProducts(){const q=document.getElementById("search").value.toLowerCase();const list=products.filter(p=>(active==="All"||p.cat===active)&&(p.name.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q)));document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><img src="${p.img}" alt="${p.name}" loading="lazy"><div class="p-info"><div class="category">${p.cat}</div><h3>${p.name}</h3><div class="price">${money(p.price)}</div><button class="add" onclick="addToCart(${p.id})">ADD TO BAG</button></div></article>`).join(""):`<div class="empty">No products found. Try another search.</div>`}
-function save(){localStorage.setItem("luminaCart",JSON.stringify(cart));updateCount();renderCart()}
-function addToCart(id){cart[id]=(cart[id]||0)+1;save();openCart()}
-function changeQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];save()}
-function removeItem(id){delete cart[id];save()}
-function updateCount(){document.getElementById("bag-count").textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
-function renderCart(){const entries=Object.entries(cart).filter(([id,qty])=>products.some(p=>p.id===Number(id))&&qty>0);const el=document.getElementById("cart-items");if(!entries.length){el.innerHTML='<div class="cart-empty">Your bag is currently empty.<br>Discover something beautiful in our collection.</div>';document.getElementById("subtotal").textContent=money(0);return}let total=0;el.innerHTML=entries.map(([id,qty])=>{const p=products.find(x=>x.id===Number(id));total+=p.price*qty;return `<div class="cart-row"><img src="${p.img}" alt="${p.name}"><div><h4>${p.name}</h4><small>${money(p.price)}</small><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button><span>${qty}</span><button onclick="changeQty(${p.id},1)">+</button></div><button class="remove" onclick="removeItem(${p.id})">Remove</button></div><strong class="line-price">${money(p.price*qty)}</strong></div>`}).join("");document.getElementById("subtotal").textContent=money(total)}
-function openCart(){document.getElementById("overlay").classList.add("show");document.getElementById("drawer").classList.add("open");renderCart()}
-function closeCart(){document.getElementById("overlay").classList.remove("show");document.getElementById("drawer").classList.remove("open")}
-function demoCheckout(){
- const count=Object.values(cart).reduce((a,b)=>a+b,0);
- if(!count){alert("Your bag is empty. Add a product before checkout.");return;}
- renderCheckoutSummary();
- document.getElementById("checkout-form").style.display="grid";
- document.getElementById("order-confirmation").classList.remove("show");
- document.getElementById("checkout-content").style.display="block";
- document.getElementById("checkout-modal").classList.add("show");
+function setCategory(c) {
+  active = c;
+  renderFilters();
+  renderProducts();
 }
-function renderCheckoutSummary(){
- const entries=Object.entries(cart).filter(([id,qty])=>products.some(p=>p.id===Number(id))&&qty>0);
- let total=0;
- const rows=entries.map(([id,qty])=>{const p=products.find(x=>x.id===Number(id));const line=p.price*qty;total+=line;return `<div class="summary-item"><span>${p.name} × ${qty}</span><strong>${money(line)}</strong></div>`}).join("");
- document.getElementById("checkout-summary").innerHTML=rows+`<div class="summary-total"><span>Subtotal</span><strong>${money(total)}</strong></div><p class="checkout-disclaimer">Delivery fee is not included and will be confirmed separately.</p>`;
+
+function renderProducts() {
+  const lang = getLang();
+  const t = translations[lang] || translations.en;
+  const q = document.getElementById("search").value.trim().toLowerCase();
+  const list = products.filter(p => {
+    const matchesCat = active === "All" || p.cat === active;
+    const translatedCat = getTranslatedCategory(p.cat, lang).toLowerCase();
+    const matchesQuery = !q ||
+      p.name.toLowerCase().includes(q) ||
+      p.cat.toLowerCase().includes(q) ||
+      translatedCat.includes(q);
+    return matchesCat && matchesQuery;
+  });
+
+  document.getElementById("products").innerHTML = list.length
+    ? list.map(p => `
+        <article class="product">
+          <img src="${p.img}" alt="${p.name}" loading="lazy">
+          <div class="p-info">
+            <div class="category">${getTranslatedCategory(p.cat, lang)}</div>
+            <h3>${p.name}</h3>
+            <div class="price">${money(p.price)}</div>
+            <button class="add" onclick="addToCart(${p.id})">${t.add}</button>
+          </div>
+        </article>`).join("")
+    : `<div class="empty">${t.noProducts}</div>`;
 }
-function closeCheckout(){document.getElementById("checkout-modal").classList.remove("show")}
-function submitOrder(event){
- event.preventDefault();
- if(!Object.values(cart).some(q=>q>0)){alert("Your bag is empty.");closeCheckout();return;}
- const form=document.getElementById("checkout-form");
- if(!form.reportValidity())return;
- const name=document.getElementById("customer-name").value.trim();
- document.getElementById("confirmation-message").textContent=`Thank you, ${name}. This is a checkout demonstration only. Your details were not sent, no order was created, and no payment was taken.`;
- document.getElementById("checkout-content").style.display="none";
- document.getElementById("order-confirmation").classList.add("show");
+
+function save() {
+  localStorage.setItem("luminaCart", JSON.stringify(cart));
+  updateCount();
+  renderCart();
 }
-function finishDemoOrder(){closeCheckout();document.getElementById("order-confirmation").classList.remove("show");document.getElementById("checkout-content").style.display="block";}
-renderFilters();renderProducts();updateCount();renderCart();
- 
-const translations = {
-en: {
-shop:"SHOP ALL", collections:"COLLECTIONS", story:"OUR STORY",
-bag:"BAG", search:"Search products...", all:"All",
-add:"ADD TO BAG", hero:"Considered pieces. Elevated everyday.",
-intro:"Discover a thoughtful edit of fashion, accessories, beauty, technology and home essentials.",
-featured:"Featured pieces", checkout:"CONTINUE TO CHECKOUT",
-empty:"Your bag is currently empty.", remove:"Remove",
-subtotal:"Subtotal", delivery:"Delivery information",
-name:"Full name", phone:"Phone number", city:"City",
-address:"Delivery address", note:"Order note",
-payment:"PAYMENT PREFERENCE", place:"PLACE DEMO ORDER",
-thanks:"Your demo order is ready."
-},
-am: {
-shop:"ሁሉንም ይግዙ", collections:"ስብስቦች", story:"ስለ እኛ",
-bag:"ቦርሳ", search:"ምርቶችን ይፈልጉ...", all:"ሁሉም",
-add:"ወደ ቦርሳ ጨምር", hero:"የተመረጡ ምርቶች። የተለየ ውበት።",
-intro:"ፋሽን፣ መለዋወጫዎች፣ የውበት ምርቶች፣ ቴክኖሎጂ እና የቤት ዕቃዎችን ያግኙ።",
-featured:"ተመራጭ ምርቶች", checkout:"ወደ ክፍያ ይቀጥሉ",
-empty:"ቦርሳዎ ባዶ ነው።", remove:"አስወግድ",
-subtotal:"ንዑስ ድምር", delivery:"የማድረሻ መረጃ",
-name:"ሙሉ ስም", phone:"ስልክ ቁጥር", city:"ከተማ",
-address:"የማድረሻ አድራሻ", note:"የትዕዛዝ ማስታወሻ",
-payment:"የክፍያ ምርጫ", place:"የሙከራ ትዕዛዝ ያስገቡ",
-thanks:"የሙከራ ትዕዛዝዎ ዝግጁ ነው።"
-},
-om: {
-shop:"HUNDAA BITADHU", collections:"WALITTI QABAMOOTA",
-story:"SEENAA KEENYA", bag:"BOORSAA",
-search:"Oomisha barbaadi...", all:"Hunda",
-add:"BOORSAA KEESSATTI DABALI",
-hero:"Filannoo bareedaa. Jireenya guyyaa guyyaa.",
-intro:"Faashinii, meeshaalee miidhaginaa, teeknooloojii fi meeshaalee mana keessaa argadhu.",
-featured:"Oomisha filataman", checkout:"KAFALTIITTI ITTI FUFI",
-empty:"Boorsaan kee duwwaa dha.", remove:"Haqi",
-subtotal:"Waliigala xiqqaa", delivery:"Odeeffannoo geejjibaa",
-name:"Maqaa guutuu", phone:"Lakkoofsa bilbilaa", city:"Magaalaa",
-address:"Teessoo geejjibaa", note:"Yaadannoo ajajaa",
-payment:"FILANNOO KAFALTII", place:"AJAAJAA YAALII GALCHI",
-thanks:"Ajajni yaalii kee qophaa'eera."
-},
-ar: {
-shop:"تسوق الكل", collections:"المجموعات", story:"قصتنا",
-bag:"الحقيبة", search:"ابحث عن المنتجات...", all:"الكل",
-add:"أضف إلى الحقيبة", hero:"قطع مختارة. أناقة يومية.",
-intro:"اكتشف الأزياء والإكسسوارات والجمال والتكنولوجيا ومنتجات المنزل.",
-featured:"منتجات مميزة", checkout:"متابعة إلى الدفع",
-empty:"حقيبتك فارغة حاليا.", remove:"إزالة",
-subtotal:"المجموع الفرعي", delivery:"معلومات التوصيل",
-name:"الاسم الكامل", phone:"رقم الهاتف", city:"المدينة",
-address:"عنوان التوصيل", note:"ملاحظة الطلب",
-payment:"طريقة الدفع", place:"تأكيد الطلب التجريبي",
-thanks:"طلبك التجريبي جاهز."
-},
-fr: {
-shop:"TOUT ACHETER", collections:"COLLECTIONS", story:"NOTRE HISTOIRE",
-bag:"PANIER", search:"Rechercher des produits...", all:"Tout",
-add:"AJOUTER AU PANIER", hero:"Des pièces choisies. Une élégance quotidienne.",
-intro:"Découvrez la mode, les accessoires, la beauté, la technologie et la maison.",
-featured:"Articles sélectionnés", checkout:"PASSER À LA CAISSE",
-empty:"Votre panier est vide.", remove:"Supprimer",
-subtotal:"Sous-total", delivery:"Informations de livraison",
-name:"Nom complet", phone:"Téléphone", city:"Ville",
-address:"Adresse de livraison", note:"Note de commande",
-payment:"MODE DE PAIEMENT", place:"COMMANDER (DÉMO)",
-thanks:"Votre commande de démonstration est prête."
-},
-es: {
-shop:"VER TODO", collections:"COLECCIONES", story:"NUESTRA HISTORIA",
-bag:"BOLSA", search:"Buscar productos...", all:"Todo",
-add:"AÑADIR A LA BOLSA", hero:"Piezas seleccionadas. Elegancia diaria.",
-intro:"Descubre moda, accesorios, belleza, tecnología y artículos para el hogar.",
-featured:"Productos destacados", checkout:"CONTINUAR AL PAGO",
-empty:"Tu bolsa está vacía.", remove:"Eliminar",
-subtotal:"Subtotal", delivery:"Información de entrega",
-name:"Nombre completo", phone:"Teléfono", city:"Ciudad",
-address:"Dirección de entrega", note:"Nota del pedido",
-payment:"MÉTODO DE PAGO", place:"REALIZAR PEDIDO DE PRUEBA",
-thanks:"Tu pedido de prueba está listo."
-},
-zh: {
-shop:"全部商品", collections:"系列", story:"品牌故事",
-bag:"购物袋", search:"搜索商品...", all:"全部",
-add:"加入购物袋", hero:"精选好物，提升日常品质。",
-intro:"探索时尚、配饰、美妆、科技和家居用品。",
-featured:"精选商品", checkout:"继续结账",
-empty:"购物袋目前为空。", remove:"删除",
-subtotal:"小计", delivery:"配送信息",
-name:"姓名", phone:"电话号码", city:"城市",
-address:"配送地址", note:"订单备注",
-payment:"付款方式", place:"提交演示订单",
-thanks:"您的演示订单已准备就绪。"
+
+function addToCart(id) {
+  cart[id] = (cart[id] || 0) + 1;
+  save();
+  openCart();
 }
-};
+
+function changeQty(id, delta) {
+  cart[id] = (cart[id] || 0) + delta;
+  if (cart[id] <= 0) delete cart[id];
+  save();
+}
+
+function removeItem(id) {
+  delete cart[id];
+  save();
+}
+
+function updateCount() {
+  document.getElementById("bag-count").textContent = Object.values(cart).reduce((a, b) => a + b, 0);
+}
+
+function renderCart() {
+  const lang = getLang();
+  const t = translations[lang] || translations.en;
+  const entries = Object.entries(cart).filter(([id, qty]) => products.some(p => p.id === Number(id)) && qty > 0);
+  const el = document.getElementById("cart-items");
+
+  if (!entries.length) {
+    el.innerHTML = `<div class="cart-empty">${t.empty}<br>${t.emptySub}</div>`;
+    document.getElementById("subtotal").textContent = money(0);
+    return;
+  }
+
+  let total = 0;
+  el.innerHTML = entries.map(([id, qty]) => {
+    const p = products.find(x => x.id === Number(id));
+    total += p.price * qty;
+    return `
+      <div class="cart-row">
+        <img src="${p.img}" alt="${p.name}">
+        <div>
+          <h4>${p.name}</h4>
+          <small>${money(p.price)}</small>
+          <div class="qty">
+            <button onclick="changeQty(${p.id},-1)">−</button>
+            <span>${qty}</span>
+            <button onclick="changeQty(${p.id},1)">+</button>
+          </div>
+          <button class="remove" onclick="removeItem(${p.id})">${t.remove}</button>
+        </div>
+        <strong class="line-price">${money(p.price * qty)}</strong>
+      </div>`;
+  }).join("");
+  document.getElementById("subtotal").textContent = money(total);
+}
+
+function openCart() {
+  document.getElementById("overlay").classList.add("show");
+  document.getElementById("drawer").classList.add("open");
+  renderCart();
+}
+
+function closeCart() {
+  document.getElementById("overlay").classList.remove("show");
+  document.getElementById("drawer").classList.remove("open");
+}
+
+function demoCheckout() {
+  const count = Object.values(cart).reduce((a, b) => a + b, 0);
+  if (!count) {
+    alert(translations[getLang()].empty);
+    return;
+  }
+  renderCheckoutSummary();
+  document.getElementById("checkout-form").style.display = "grid";
+  document.getElementById("order-confirmation").classList.remove("show");
+  document.getElementById("checkout-content").style.display = "block";
+  document.getElementById("checkout-modal").classList.add("show");
+}
+
+function renderCheckoutSummary() {
+  const t = translations[getLang()] || translations.en;
+  const entries = Object.entries(cart).filter(([id, qty]) => products.some(p => p.id === Number(id)) && qty > 0);
+  let total = 0;
+  const rows = entries.map(([id, qty]) => {
+    const p = products.find(x => x.id === Number(id));
+    const line = p.price * qty;
+    total += line;
+    return `<div class="summary-item"><span>${p.name} × ${qty}</span><strong>${money(line)}</strong></div>`;
+  }).join("");
+
+  document.getElementById("checkout-summary").innerHTML =
+    rows +
+    `<div class="summary-total"><span>${t.subtotal}</span><strong>${money(total)}</strong></div>` +
+    `<p class="checkout-disclaimer">${t.deliveryNote}</p>`;
+}
+
+function closeCheckout() {
+  document.getElementById("checkout-modal").classList.remove("show");
+}
+
+function submitOrder(event) {
+  event.preventDefault();
+  if (!Object.values(cart).some(q => q > 0)) {
+    alert(translations[getLang()].empty);
+    closeCheckout();
+    return;
+  }
+  const form = document.getElementById("checkout-form");
+  if (!form.reportValidity()) return;
+  const name = document.getElementById("customer-name").value.trim();
+  document.getElementById("confirmation-message").textContent =
+    `Thank you, ${name}. This is a checkout demonstration only. Your details were not sent, no order was created, and no payment was taken.`;
+  document.getElementById("checkout-content").style.display = "none";
+  document.getElementById("order-confirmation").classList.add("show");
+}
+
+function finishDemoOrder() {
+  closeCheckout();
+  document.getElementById("order-confirmation").classList.remove("show");
+  document.getElementById("checkout-content").style.display = "block";
+}
 
 const languageSelector = document.getElementById("language-selector");
 
 function changeLanguage(lang) {
   const t = translations[lang] || translations.en;
 
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.documentElement.lang = lang;
+
+  document.getElementById("announcement").textContent = t.announcement;
+  document.getElementById("brand-sub").textContent = t.brandSub;
+
   document.querySelectorAll(".nav a").forEach((link, i) => {
     link.textContent = [t.shop, t.collections, t.story][i];
   });
 
   document.querySelector(".cart-btn").childNodes[0].textContent = t.bag + " ";
-
   document.getElementById("search").placeholder = t.search;
 
+  document.getElementById("hero-eyebrow").textContent = t.heroEyebrow;
   document.querySelector(".hero h1").textContent = t.hero;
   document.querySelector(".hero p").textContent = t.intro;
+  document.getElementById("hero-cta").textContent = t.heroCta;
+
+  document.getElementById("shop-eyebrow").textContent = t.shopEyebrow;
   document.querySelector(".section-head h2").textContent = t.featured;
 
-  document.querySelectorAll(".add").forEach(button => {
-    button.textContent = t.add;
-  });
+  document.getElementById("bag-heading").textContent = t.bagHeading;
+  document.getElementById("subtotal-label").textContent = t.subtotal;
+  document.getElementById("cart-note").textContent = t.cartNote;
+  document.getElementById("checkout-btn").textContent = t.checkout;
 
-  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-  document.documentElement.lang = lang;
+  document.getElementById("checkout-heading").textContent = t.checkoutHeading;
+  document.getElementById("details-eyebrow").textContent = t.detailsEyebrow;
+  document.getElementById("delivery-heading").textContent = t.delivery;
+  document.getElementById("label-name").textContent = t.name + " *";
+  document.getElementById("label-phone").textContent = t.phone + " *";
+  document.getElementById("label-city").textContent = t.city + " *";
+  document.getElementById("label-address").textContent = t.address + " *";
+  document.getElementById("label-note").textContent = t.note;
+  document.getElementById("payment-eyebrow").textContent = t.paymentEyebrow;
+  document.getElementById("pay-cod").textContent = t.cod;
+  document.getElementById("pay-telebirr").textContent = t.telebirr;
+  document.getElementById("pay-bank").textContent = t.bank;
+  document.getElementById("place-order-btn").textContent = t.place;
+  document.getElementById("checkout-disclaimer").textContent = t.disclaimer;
+  document.getElementById("summary-heading").textContent = t.summaryHeading;
+  document.getElementById("thanks-eyebrow").textContent = t.thanksEyebrow;
+  document.getElementById("thanks-heading").textContent = t.thanks;
+  document.getElementById("continue-shopping-btn").textContent = t.continueShopping;
+
+  document.getElementById("about").textContent = t.footer;
 
   renderFilters();
+  renderProducts();
+  renderCart();
+  if (document.getElementById("checkout-modal").classList.contains("show")) {
+    renderCheckoutSummary();
+  }
 }
-</script></body></html>
+
+languageSelector.addEventListener("change", e => changeLanguage(e.target.value));
+
+changeLanguage(languageSelector.value);
+updateCount();
+</script>
+</body>
+</html>
