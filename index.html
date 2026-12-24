@@ -6,15 +6,19 @@
 <title>LUMINA — Curated Living</title>
 <style>
 :root{--ink:#242321;--muted:#77736d;--paper:#f8f6f1;--white:#fff;--gold:#b89b6b;--line:#e8e3da;--dark:#282724}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input{font:inherit}button{cursor:pointer}.announcement{background:var(--dark);color:#f8f4ec;text-align:center;padding:10px;font-size:11px;letter-spacing:2px}.wrap{max-width:1240px;margin:auto;padding:0 28px}header{background:rgba(248,246,241,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.head{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:29px;letter-spacing:5px}.brand small{display:block;font:9px Arial;letter-spacing:4px;text-align:center;color:var(--muted);margin-top:3px}.nav{display:flex;gap:25px}.nav a{font-size:11px;letter-spacing:1.5px;text-decoration:none;color:var(--ink)}.actions{display:flex;align-items:center;gap:12px}.cart-btn{background:var(--dark);color:white;border:0;padding:12px 17px;font-size:11px;letter-spacing:1px}.cart-btn span{background:var(--gold);color:#fff;border-radius:20px;padding:3px 7px;margin-inline-start:6px}.hero{padding:65px 0 55px;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.hero h1{font:clamp(42px,5vw,68px)/1.08 Georgia,serif;font-weight:400;margin:18px 0}.hero p{color:var(--muted);line-height:1.8;max-width:440px;font-size:14px}.hero img{width:100%;height:390px;object-fit:cover}.dark-link{display:inline-block;background:var(--dark);color:white;text-decoration:none;padding:15px 23px;margin-top:14px;font-size:10px;letter-spacing:2px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:22px 0}.section-head h2{font:36px Georgia,serif;font-weight:400;margin:8px 0}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.filters button{border:1px solid var(--line);background:transparent;padding:10px 15px;color:var(--muted);font-size:11px}.filters button.active{background:var(--dark);color:white;border-color:var(--dark)}.tools{display:flex;gap:10px;align-items:center}.search{border:1px solid var(--line);background:white;padding:12px 14px;min-width:220px;outline:none}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 18px;padding-bottom:65px}.product{background:white}.product img{width:100%;height:245px;object-fit:cover;background:#eee}.p-info{padding:15px}.category{font-size:9px;color:var(--gold);letter-spacing:2px;text-transform:uppercase}.product h3{font:19px Georgia,serif;font-weight:400;margin:9px 0}.price{font-size:13px;font-weight:bold}.add{width:100%;border:1px solid var(--dark);background:white;padding:12px;margin-top:13px;font-size:10px;letter-spacing:1.5px}.add:hover{background:var(--dark);color:white}.empty{grid-column:1/-1;text-align:center;padding:45px;color:var(--muted)}footer{background:var(--dark);color:#eee;padding:35px 0;text-align:center;font:10px Arial;letter-spacing:2px}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.announcement{background:var(--dark);color:#f8f4ec;text-align:center;padding:10px;font-size:11px;letter-spacing:2px}.wrap{max-width:1240px;margin:auto;padding:0 28px}header{background:rgba(248,246,241,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.head{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:29px;letter-spacing:5px}.brand small{display:block;font:9px Arial;letter-spacing:4px;text-align:center;color:var(--muted);margin-top:3px}.nav{display:flex;gap:25px}.nav a{font-size:11px;letter-spacing:1.5px;text-decoration:none;color:var(--ink)}.actions{display:flex;align-items:center;gap:10px}.cart-btn{background:var(--dark);color:white;border:0;padding:11px 16px;font-size:11px;letter-spacing:1px}.cart-btn span{background:var(--gold);color:#fff;border-radius:20px;padding:2px 7px;margin-inline-start:6px}.hero{padding:60px 0 50px;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.hero h1{font:clamp(42px,5vw,68px)/1.08 Georgia,serif;font-weight:400;margin:18px 0}.hero p{color:var(--muted);line-height:1.8;max-width:440px;font-size:14px}.hero img{width:100%;height:390px;object-fit:cover;background:#eae5dc}.dark-link{display:inline-block;background:var(--dark);color:white;text-decoration:none;padding:15px 23px;margin-top:14px;font-size:10px;letter-spacing:2px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:22px 0;gap:15px;flex-wrap:wrap}.section-head h2{font:36px Georgia,serif;font-weight:400;margin:8px 0}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 22px}.filters button{border:1px solid var(--line);background:transparent;padding:10px 15px;color:var(--muted);font-size:11px}.filters button.active{background:var(--dark);color:white;border-color:var(--dark)}.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.search,.sort-select{border:1px solid var(--line);background:white;padding:12px 14px;outline:none;color:var(--ink)}.search{min-width:210px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 18px;padding-bottom:65px}.product{background:white;position:relative;display:flex;flex-direction:column}.product-media{position:relative;cursor:pointer;overflow:hidden;background:#eee}.product img{width:100%;height:245px;object-fit:cover;display:block;transition:transform .3s ease}.product-media:hover img{transform:scale(1.03)}.fav-btn{position:absolute;top:10px;inset-inline-end:10px;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:15px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px #0001}.fav-btn.active{color:#b03a2e}.p-info{padding:15px;display:flex;flex-direction:column;flex:1}.category{font-size:9px;color:var(--gold);letter-spacing:2px;text-transform:uppercase}.product h3{font:19px Georgia,serif;font-weight:400;margin:9px 0;cursor:pointer}.price{font-size:13px;font-weight:bold;margin-top:auto}.add{width:100%;border:1px solid var(--dark);background:white;padding:12px;margin-top:13px;font-size:10px;letter-spacing:1.5px;transition:.2s}.add:hover{background:var(--dark);color:white}.empty{grid-column:1/-1;text-align:center;padding:45px;color:var(--muted)}footer{background:var(--dark);color:#eee;padding:35px 20px;text-align:center;font:10px Arial;letter-spacing:2px}
 .overlay{display:none;position:fixed;inset:0;background:#0008;z-index:10}.overlay.show{display:block}.drawer{position:fixed;inset-inline-end:0;top:0;height:100%;width:min(470px,100%);background:var(--paper);z-index:11;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column;box-shadow:-10px 0 35px #0002}
 html[dir="rtl"] .drawer{transform:translateX(-105%)}
-.drawer.open{transform:translateX(0) !important}.drawer-head{padding:24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.drawer-head h2{font:30px Georgia,serif;font-weight:400;margin:0}.close{border:0;background:none;font-size:27px}.cart-items{padding:10px 24px;overflow:auto;flex:1}.cart-row{display:grid;grid-template-columns:76px 1fr auto;gap:13px;padding:17px 0;border-bottom:1px solid var(--line);align-items:center}.cart-row img{width:76px;height:86px;object-fit:cover}.cart-row h4{font:16px Georgia,serif;margin:0 0 7px}.cart-row small{color:var(--muted)}.qty{display:flex;align-items:center;gap:10px;margin-top:9px}.qty button{width:25px;height:25px;border:1px solid var(--line);background:white}.remove{border:0;background:none;color:#887b6b;font-size:11px;text-decoration:underline;margin-top:8px}.line-price{font-size:12px;white-space:nowrap}.cart-foot{padding:22px 24px;border-top:1px solid var(--line);background:white}.total-line{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px}.note{font-size:11px;color:var(--muted);line-height:1.5;margin:10px 0}.checkout{width:100%;background:var(--dark);color:white;border:0;padding:16px;letter-spacing:2px;font-size:11px}.cart-empty{text-align:center;color:var(--muted);padding:45px 10px;line-height:1.7}
+.drawer.open{transform:translateX(0) !important}.drawer-head{padding:24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.drawer-head h2{font:30px Georgia,serif;font-weight:400;margin:0}.close{border:0;background:none;font-size:27px;color:var(--ink)}.cart-items{padding:10px 24px;overflow:auto;flex:1}.cart-row{display:grid;grid-template-columns:76px 1fr auto;gap:13px;padding:17px 0;border-bottom:1px solid var(--line);align-items:center}.cart-row img{width:76px;height:86px;object-fit:cover;background:#eee}.cart-row h4{font:16px Georgia,serif;margin:0 0 7px}.cart-row small{color:var(--muted)}.qty{display:flex;align-items:center;gap:10px;margin-top:9px}.qty button{width:25px;height:25px;border:1px solid var(--line);background:white}.remove{border:0;background:none;color:#887b6b;font-size:11px;text-decoration:underline;margin-top:8px}.line-price{font-size:12px;white-space:nowrap}.cart-foot{padding:22px 24px;border-top:1px solid var(--line);background:white}.total-line{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px}.note{font-size:11px;color:var(--muted);line-height:1.5;margin:10px 0}.checkout{width:100%;background:var(--dark);color:white;border:0;padding:16px;letter-spacing:2px;font-size:11px}.cart-empty{text-align:center;color:var(--muted);padding:45px 10px;line-height:1.7}
 
-.checkout-modal{display:none;position:fixed;inset:0;background:#0009;z-index:20;overflow:auto;padding:28px 14px}
-.checkout-modal.show{display:block}.checkout-panel{max-width:900px;margin:20px auto;background:var(--paper);box-shadow:0 15px 55px #0003}
-.checkout-top{padding:22px 28px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
-.checkout-top h2{font:30px Georgia,serif;font-weight:400;margin:0}
+.modal{display:none;position:fixed;inset:0;background:#0009;z-index:20;overflow:auto;padding:28px 14px}
+.modal.show{display:block}.modal-panel{max-width:900px;margin:20px auto;background:var(--paper);box-shadow:0 15px 55px #0003}
+.modal-top{padding:22px 28px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.modal-top h2{font:30px Georgia,serif;font-weight:400;margin:0}
+.quickview-body{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:28px;align-items:center}
+.quickview-body img{width:100%;height:340px;object-fit:cover;background:#eee}
+.quickview-body h3{font:28px Georgia,serif;font-weight:400;margin:10px 0}
+.quickview-body p{color:var(--muted);line-height:1.7;font-size:14px}
 .checkout-body{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;padding:28px}
 .checkout-form h3,.order-summary h3{font:22px Georgia,serif;font-weight:400;margin:0 0 18px}
 .field{margin-bottom:14px}.field label{display:block;font-size:10px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
@@ -32,9 +36,9 @@ html[dir="rtl"] .drawer{transform:translateX(-105%)}
 .checkout-disclaimer{font-size:10px;color:var(--muted);line-height:1.6;margin-top:12px}
 .confirmation{display:none;padding:55px 28px;text-align:center}.confirmation.show{display:block}
 .confirmation h2{font:34px Georgia,serif;font-weight:400}.confirmation p{color:var(--muted);line-height:1.7}
-@media(max-width:700px){.checkout-body{grid-template-columns:1fr;padding:20px}.checkout-top{padding:18px 20px}.field-row{grid-template-columns:1fr}}
-
-@media(max-width:850px){.nav{display:none}.hero{grid-template-columns:1fr;padding-top:35px}.hero img{height:300px}.grid{grid-template-columns:repeat(2,1fr)}.head{height:70px}.tools{width:100%;margin-top:15px}.search{flex:1;min-width:0}.section-head{display:block}}@media(max-width:480px){.wrap{padding:0 16px}.grid{gap:12px}.product img{height:180px}.p-info{padding:11px}.product h3{font-size:16px}.brand{font-size:24px}.hero img{height:230px}}
+@media(max-width:700px){.checkout-body,.quickview-body{grid-template-columns:1fr;padding:20px}.modal-top{padding:18px 20px}.field-row{grid-template-columns:1fr}}
+@media(max-width:850px){.nav{display:none}.hero{grid-template-columns:1fr;padding-top:35px}.hero img{height:300px}.grid{grid-template-columns:repeat(2,1fr)}.head{height:70px}.tools{width:100%;margin-top:12px}.search{flex:1;min-width:0}.section-head{display:block}}
+@media(max-width:480px){.wrap{padding:0 16px}.grid{gap:12px}.product img{height:180px}.p-info{padding:11px}.product h3{font-size:16px}.brand{font-size:24px}.hero img{height:230px}}
 </style>
 </head>
 <body>
@@ -44,12 +48,12 @@ html[dir="rtl"] .drawer{transform:translateX(-105%)}
   <div class="wrap head">
     <div class="brand">LUMINA<small id="brand-sub">CURATED LIVING</small></div>
     <nav class="nav">
-      <a href="#catalogue">SHOP ALL</a>
-      <a href="#catalogue">COLLECTIONS</a>
-      <a href="#about">OUR STORY</a>
+      <a href="#catalogue" id="nav-shop">SHOP ALL</a>
+      <a href="#catalogue" id="nav-collections">COLLECTIONS</a>
+      <a href="#about" id="nav-story">OUR STORY</a>
     </nav>
     <div class="actions">
-      <select id="language-selector" aria-label="Language">
+      <select id="language-selector" aria-label="Language" onchange="setLanguage(this.value)">
         <option value="en">English</option>
         <option value="am">አማርኛ</option>
         <option value="om">Afaan Oromo</option>
@@ -60,7 +64,7 @@ html[dir="rtl"] .drawer{transform:translateX(-105%)}
         <option value="sw">Kiswahili</option>
         <option value="de">Deutsch</option>
       </select>
-      <button class="cart-btn" onclick="openCart()">BAG <span id="bag-count">0</span></button>
+      <button class="cart-btn" onclick="openCart()"><span id="bag-label">BAG</span> <span id="bag-count">0</span></button>
     </div>
   </div>
 </header>
@@ -73,7 +77,7 @@ html[dir="rtl"] .drawer{transform:translateX(-105%)}
       <p id="hero-intro">Discover a thoughtful edit of fashion, accessories, beauty, technology and home essentials — selected to bring a little more beauty to every day.</p>
       <a class="dark-link" id="hero-cta" href="#catalogue">EXPLORE THE COLLECTION</a>
     </div>
-    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85" alt="Curated fashion collection">
+    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85" alt="Curated fashion collection" onerror="handleImgError(this, 'LUMINA')">
   </section>
 
   <section id="catalogue">
@@ -84,6 +88,11 @@ html[dir="rtl"] .drawer{transform:translateX(-105%)}
       </div>
       <div class="tools">
         <input class="search" id="search" placeholder="Search products..." oninput="renderProducts()">
+        <select class="sort-select" id="sort-select" aria-label="Sort products" onchange="renderProducts()">
+          <option value="featured">Sort: Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
       </div>
     </div>
     <div class="filters" id="filters"></div>
@@ -110,9 +119,21 @@ html[dir="rtl"] .drawer{transform:translateX(-105%)}
   </div>
 </aside>
 
-<div class="checkout-modal" id="checkout-modal">
-  <div class="checkout-panel">
-    <div class="checkout-top">
+<!-- Quick View Modal -->
+<div class="modal" id="quickview-modal" onclick="if(event.target===this) closeQuickView()">
+  <div class="modal-panel" style="max-width:760px">
+    <div class="modal-top">
+      <h2 id="qv-title">Product details</h2>
+      <button class="close" onclick="closeQuickView()" aria-label="Close quick view">×</button>
+    </div>
+    <div class="quickview-body" id="quickview-body"></div>
+  </div>
+</div>
+
+<!-- Checkout Modal -->
+<div class="modal" id="checkout-modal" onclick="if(event.target===this) closeCheckout()">
+  <div class="modal-panel">
+    <div class="modal-top">
       <h2 id="checkout-heading">Secure checkout</h2>
       <button class="close" onclick="closeCheckout()" aria-label="Close checkout">×</button>
     </div>
@@ -170,46 +191,60 @@ html[dir="rtl"] .drawer{transform:translateX(-105%)}
 </div>
 
 <script>
+const FALLBACK_SVG = (label) =>
+  `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+      <rect width="600" height="450" fill="#ece7dd"/>
+      <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="#b89b6b" font-family="Georgia,serif" font-size="22" letter-spacing="4">LUMINA</text>
+      <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#77736d" font-family="Arial,sans-serif" font-size="14">${String(label).slice(0, 32)}</text>
+    </svg>`
+  )}`;
+
+function handleImgError(img, label) {
+  img.onerror = null;
+  img.src = FALLBACK_SVG(label || "Image unavailable");
+}
+
 const products = [
-  {id:1, name:"Linen Tailored Shirt", cat:"Fashion", price:2850, img:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=80"},
-  {id:2, name:"Classic Everyday Dress", cat:"Fashion", price:4200, img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"},
-  {id:3, name:"Leather Crossbody Bag", cat:"Shoes & Bags", price:5600, img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80"},
-  {id:4, name:"Minimal Leather Sneakers", cat:"Shoes & Bags", price:6800, img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"},
-  {id:5, name:"Daily Glow Skincare Set", cat:"Beauty", price:1950, img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
-  {id:6, name:"Botanical Face Serum", cat:"Beauty", price:1450, img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80"},
-  {id:7, name:"Wireless Headphones", cat:"Electronics", price:7900, img:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80"},
-  {id:8, name:"Smart Everyday Watch", cat:"Electronics", price:9800, img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80"},
-  {id:9, name:"Sculptural Ceramic Vase", cat:"Home & Living", price:1750, img:"https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=80"},
-  {id:10, name:"Soft Woven Throw", cat:"Home & Living", price:3200, img:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80"},
-  {id:11, name:"Classic Gold-Tone Watch", cat:"Accessories", price:6200, img:"https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=700&q=80"},
-  {id:12, name:"Everyday Sunglasses", cat:"Accessories", price:2300, img:"https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80"},
-  {id:13, name:"Scented Soy Candle", cat:"Home & Living", price:1650, img:"https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQsNeOQV6gv3ckxg_-5c8ZbK58DARvHi_cosI_LxNPnwq9quTgG3EDT8da_8L5PwRXJaWs_Hz8mxkD6wZs"},
-  {id:14, name:"Minimal Leather Card Wallet", cat:"Accessories", price:2400, img:"https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQlLEdMlshnmDmzoZ9zQEBPRzd5FZJcDG01rGDOorWzz0s-yp0zR5DG2G-GHtL6IF7qHphJl2UROIxNMX4"},
-  {id:15, name:"Handmade Ceramic Cup Set", cat:"Home & Living", price:2100, img:"https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTom4jN_JZ-l6hFD3rQdJft2TfoBWW2uzq_OPypLZAYKwo3LT6UlEUZlHEc9tj1sGe3yZ-zKAItbO0KRU8"},
-  {id:16, name:"Linen Throw Pillow", cat:"Home & Living", price:1850, img:"https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS9JlIG7DyVbAw--pEPjyqxJ5sKUI8u7Qz0FNdIFN2ntG2vvwKYUq06Jd9KZII7NvGQdH6FYvZhN4s9XIQ"},
-  {id:17, name:"Classic Brown Pumps & Tote Set", cat:"Shoes & Bags", price:8500, img:"shoe and bag.jpg (2).jpg"},
-  {id:18, name:"Neutral Suede Pumps & Mini Bag", cat:"Shoes & Bags", price:7200, img:"shoe and bag.jpg (3).jpg"},
-  {id:19, name:"White Strappy Sandals", cat:"Shoes & Bags", price:4200, img:"shoe and bag.jpg (4).jpg"},
-  {id:20, name:"White Saddle Bag & Tie Heels", cat:"Shoes & Bags", price:6900, img:"shoe and bag.jpg (5).jpg"},
-  {id:21, name:"Pearl Beaded Bag & Cream Heels", cat:"Shoes & Bags", price:9500, img:"shoe and bag.jpg (6).jpg"},
-  {id:22, name:"Crystal Bow Pumps & Mini Bag", cat:"Shoes & Bags", price:7800, img:"shoe and bag.jpg (7).jpg"},
-  {id:23, name:"Nude Top-Handle Mini Bag", cat:"Shoes & Bags", price:6500, img:"shoe and bag.jpg (8).jpg"},
-  {id:24, name:"Patterned Tote & Lime Slides", cat:"Shoes & Bags", price:5900, img:"shoe and bag.jpg (9).jpg"},
-  {id:25, name:"Cream Leather Tote & Woven Slides", cat:"Shoes & Bags", price:6400, img:"shoe and bag.jpg (10).jpg"}
+  {id:1, name:"Linen Tailored Shirt", cat:"Fashion", price:2850, desc:"Breathable tailored linen shirt designed for effortless everyday wear.", img:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=80"},
+  {id:2, name:"Classic Everyday Dress", cat:"Fashion", price:4200, desc:"Timeless silhouette crafted for comfort from morning to evening.", img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"},
+  {id:3, name:"Leather Crossbody Bag", cat:"Shoes & Bags", price:5600, desc:"Structured crossbody bag with clean hardware and adjustable strap.", img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80"},
+  {id:4, name:"Minimal Leather Sneakers", cat:"Shoes & Bags", price:6800, desc:"Low-profile everyday sneakers with cushioned soles.", img:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"},
+  {id:5, name:"Daily Glow Skincare Set", cat:"Beauty", price:1950, desc:"Curated daily essentials to refresh and hydrate your skin.", img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
+  {id:6, name:"Botanical Face Serum", cat:"Beauty", price:1450, desc:"Lightweight botanical serum for a balanced, natural finish.", img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80"},
+  {id:7, name:"Wireless Headphones", cat:"Electronics", price:7900, desc:"Crisp wireless audio with soft over-ear comfort.", img:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80"},
+  {id:8, name:"Smart Everyday Watch", cat:"Electronics", price:9800, desc:"Modern wearable combining clean design with everyday utility.", img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80"},
+  {id:9, name:"Sculptural Ceramic Vase", cat:"Home & Living", price:1750, desc:"Minimal matte ceramic vase that anchors any shelf or table.", img:"https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=700&q=80"},
+  {id:10, name:"Soft Woven Throw", cat:"Home & Living", price:3200, desc:"Textured woven throw blanket for warm, layered living spaces.", img:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80"},
+  {id:11, name:"Classic Gold-Tone Watch", cat:"Accessories", price:6200, desc:"Refined analog timepiece with a warm gold-tone finish.", img:"https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=700&q=80"},
+  {id:12, name:"Everyday Sunglasses", cat:"Accessories", price:2300, desc:"UV-protective frames with a balanced classic shape.", img:"https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80"},
+  {id:13, name:"Scented Soy Candle", cat:"Home & Living", price:1650, desc:"Hand-poured soy candle with a soft, calming aroma.", img:"https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQsNeOQV6gv3ckxg_-5c8ZbK58DARvHi_cosI_LxNPnwq9quTgG3EDT8da_8L5PwRXJaWs_Hz8mxkD6wZs"},
+  {id:14, name:"Minimal Leather Card Wallet", cat:"Accessories", price:2400, desc:"Slim cardholder designed to keep essentials organized.", img:"https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQlLEdMlshnmDmzoZ9zQEBPRzd5FZJcDG01rGDOorWzz0s-yp0zR5DG2G-GHtL6IF7qHphJl2UROIxNMX4"},
+  {id:15, name:"Handmade Ceramic Cup Set", cat:"Home & Living", price:2100, desc:"Set of speckled ceramic cups for coffee or tea rituals.", img:"https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTom4jN_JZ-l6hFD3rQdJft2TfoBWW2uzq_OPypLZAYKwo3LT6UlEUZlHEc9tj1sGe3yZ-zKAItbO0KRU8"},
+  {id:16, name:"Linen Throw Pillow", cat:"Home & Living", price:1850, desc:"Soft neutral linen cushion cover to refresh your sofa.", img:"https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS9JlIG7DyVbAw--pEPjyqxJ5sKUI8u7Qz0FNdIFN2ntG2vvwKYUq06Jd9KZII7NvGQdH6FYvZhN4s9XIQ"},
+  {id:17, name:"Classic Brown Pumps & Tote Set", cat:"Shoes & Bags", price:8500, desc:"Coordinated brown tote and pumps set for polished days.", img:"shoe and bag.jpg (2).jpg"},
+  {id:18, name:"Neutral Suede Pumps & Mini Bag", cat:"Shoes & Bags", price:7200, desc:"Soft neutral suede pairing for versatile styling.", img:"shoe and bag.jpg (3).jpg"},
+  {id:19, name:"White Strappy Sandals", cat:"Shoes & Bags", price:4200, desc:"Minimal strappy sandals in crisp white.", img:"shoe and bag.jpg (4).jpg"},
+  {id:20, name:"White Saddle Bag & Tie Heels", cat:"Shoes & Bags", price:6900, desc:"Chic white saddle bag matched with delicate tie heels.", img:"shoe and bag.jpg (5).jpg"},
+  {id:21, name:"Pearl Beaded Bag & Cream Heels", cat:"Shoes & Bags", price:9500, desc:"Statement pearl-beaded bag paired with cream heels.", img:"shoe and bag.jpg (6).jpg"},
+  {id:22, name:"Crystal Bow Pumps & Mini Bag", cat:"Shoes & Bags", price:7800, desc:"Occasion-ready bow pumps and matching mini bag.", img:"shoe and bag.jpg (7).jpg"},
+  {id:23, name:"Nude Top-Handle Mini Bag", cat:"Shoes & Bags", price:6500, desc:"Compact top-handle bag in a versatile nude tone.", img:"shoe and bag.jpg (8).jpg"},
+  {id:24, name:"Patterned Tote & Lime Slides", cat:"Shoes & Bags", price:5900, desc:"Fresh patterned tote paired with bright casual slides.", img:"shoe and bag.jpg (9).jpg"},
+  {id:25, name:"Cream Leather Tote & Woven Slides", cat:"Shoes & Bags", price:6400, desc:"Relaxed cream tote paired with woven flat slides.", img:"shoe and bag.jpg (10).jpg"}
 ];
 
-const categories = ["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories"];
+const categories = ["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories","Saved"];
 
 const categoryTranslations = {
-  en: ["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories"],
-  am: ["ሁሉም","ፋሽን","ጫማ እና ቦርሳ","ውበት","ኤሌክትሮኒክስ","ቤት እና ኑሮ","መለዋወጫዎች"],
-  om: ["Hunda","Faashinii","Kophee fi Boorsaa","Bareedina","Elektirooniksii","Mana fi Jireenya","Miidhagina"],
-  ar: ["الكل","الأزياء","الأحذية والحقائب","الجمال","الإلكترونيات","المنزل والمعيشة","الإكسسوارات"],
-  fr: ["Tout","Mode","Chaussures et sacs","Beauté","Électronique","Maison et déco","Accessoires"],
-  es: ["Todo","Moda","Zapatos y bolsos","Belleza","Electrónica","Hogar y vida","Accesorios"],
-  zh: ["全部","时尚","鞋包","美妆","电子产品","家居生活","配饰"],
-  sw: ["Zote","Mitindo","Viatu na Mikoba","Urembo","Elektroniki","Nyumbani na Maisha","Vifaa"],
-  de: ["Alle","Mode","Schuhe & Taschen","Beauty","Elektronik","Wohnen & Leben","Accessoires"]
+  en: ["All","Fashion","Shoes & Bags","Beauty","Electronics","Home & Living","Accessories","Saved"],
+  am: ["ሁሉም","ፋሽን","ጫማ እና ቦርሳ","ውበት","ኤሌክትሮኒክስ","ቤት እና ኑሮ","መለዋወጫዎች","የተቀመጡ"],
+  om: ["Hunda","Faashinii","Kophee fi Boorsaa","Bareedina","Elektirooniksii","Mana fi Jireenya","Miidhagina","Olkaa'ame"],
+  ar: ["الكل","الأزياء","الأحذية والحقائب","الجمال","الإلكترونيات","المنزل والمعيشة","الإكسسوارات","المحفوظة"],
+  fr: ["Tout","Mode","Chaussures et sacs","Beauté","Électronique","Maison et déco","Accessoires","Favoris"],
+  es: ["Todo","Moda","Zapatos y bolsos","Belleza","Electrónica","Hogar y vida","Accesorios","Guardados"],
+  zh: ["全部","时尚","鞋包","美妆","电子产品","家居生活","配饰","已收藏"],
+  sw: ["Zote","Mitindo","Viatu na Mikoba","Urembo","Elektroniki","Nyumbani na Maisha","Vifaa","Zilizohifadhiwa"],
+  de: ["Alle","Mode","Schuhe & Taschen","Beauty","Elektronik","Wohnen & Leben","Accessoires","Gespeichert"]
 };
 
 const translations = {
@@ -219,7 +254,7 @@ const translations = {
     bagHeading:"Your bag", checkoutHeading:"Secure checkout", detailsEyebrow:"YOUR DETAILS",
     paymentEyebrow:"PAYMENT PREFERENCE", summaryHeading:"Order summary", thanksEyebrow:"THANK YOU",
     continueShopping:"CONTINUE SHOPPING", emptySub:"Discover something beautiful in our collection.",
-    noProducts:"No products found. Try another search.",
+    noProducts:"No products found. Try another search or category.",
     cartNote:"Delivery and any applicable fees are calculated separately. This is a demo cart; checkout and payment are not connected yet.",
     deliveryNote:"Delivery fee is not included and will be confirmed separately.",
     disclaimer:"Demo only: this form does not send your information, create a real order, or collect payment. Do not enter sensitive payment details.",
@@ -394,34 +429,34 @@ const translations = {
     cod:"Malipo wakati wa kupokea (majaribio)", telebirr:"Telebirr (inahitaji kuunganishwa)", bank:"Uhamisho wa benki (maelezo yatatolewa)",
     footer:"LUMINA · UREMBO KATIKA KILA CHAGUO · BEI KWA BIRR YA ETHIOPIA (ETB)",
     shop:"NUNUA ZOTE", collections:"MIKUSANYIKO", story:"HISTORIA YETU",
-    bag:"MFUKO", search:"Tafuta bidhaa...", add:"WEKA KWENYE Mfuko",
+    bag:"MFUKO", search:"Tafuta bidhaa...", add:"WEKA KWENYE MFUKO",
     hero:"Bidhaa zilizochaguliwa. Ubora wa kila siku.",
     intro:"Gundua mitindo, vifaa, urembo, teknolojia na mahitaji ya nyumbani.",
     featured:"Bidhaa maalum", checkout:"ENDELEA KULIPA",
     empty:"Mfuko wako hauna kitu kwa sasa.", remove:"Ondoa",
     subtotal:"Jumla ndogo", delivery:"Taarifa za usafirishaji",
-    name:"Jina kamili", phone:"Nambari ya simu", city:"Jiji",
+    name:"Jina kamili", phone:"Nambari ya simu", city:"Mji",
     address:"Anwani ya usafirishaji", note:"Maelezo ya oda",
     payment:"NJIA YA MALIPO", place:"WEKA ODA YA MAJARIBIO",
     thanks:"Oda yako ya majaribio iko tayari."
   },
   de: {
-    brandSub:"KURATIERTES LEBEN", announcement:"KOSTENLOSE LIEFERUNG AUF AUSGEWÄHLTE BESTELLUNGEN · LUMINA ENTDECKEN",
-    heroEyebrow:"DIE LUMINA KOLLEKTION", heroCta:"KOLLEKTION ENTDECKEN", shopEyebrow:"AUSGEWÄHLTE STÜCKE",
+    brandSub:"KURATIERTES LEBEN", announcement:"KOSTENLOSE LIEFERUNG AUF AUSGEWÄHLTE BESTELLUNGEN · ENTDECKE LUMINA",
+    heroEyebrow:"DIE LUMINA KOLLEKTION", heroCta:"KOLLEKTION ENTDECKEN", shopEyebrow:"DIE AUSWAHL",
     bagHeading:"Deine Tasche", checkoutHeading:"Sicherer Checkout", detailsEyebrow:"DEINE ANGABEN",
     paymentEyebrow:"ZAHLUNGSWUNSCH", summaryHeading:"Bestellübersicht", thanksEyebrow:"DANKE",
-    continueShopping:"WEITER EINKAUFEN", emptySub:"Entdecke etwas Besonderes in unserer Kollektion.",
+    continueShopping:"WEITER EINKAUFEN", emptySub:"Entdecke etwas Schönes in unserer Kollektion.",
     noProducts:"Keine Produkte gefunden. Versuche eine andere Suche.",
-    cartNote:"Versand und eventuelle Gebühren werden separat berechnet. Dies ist ein Demo-Warenkorb ohne Zahlungsanbindung.",
-    deliveryNote:"Versandkosten sind nicht enthalten und werden separat bestätigt.",
+    cartNote:"Lieferung und etwaige Gebühren werden separat berechnet. Dies ist ein Demo-Warenkorb ohne Zahlungsanbindung.",
+    deliveryNote:"Die Versandkosten sind nicht enthalten und werden separat bestätigt.",
     disclaimer:"Nur Demo: Dieses Formular sendet keine Daten, erstellt keine echte Bestellung und zieht kein Geld ein.",
-    cod:"Nachnahme / Bar bei Lieferung (Demo)", telebirr:"Telebirr (Integration erforderlich)", bank:"Banküberweisung (Details folgen)",
-    footer:"LUMINA · STIL IN JEDER WAHL · PREISE IN ÄTHIOPISCHEN BIRR (ETB)",
-    shop:"ALLE PRODUKTE", collections:"KOLLEKTIONEN", story:"UNSERE GESCHICHTE",
+    cod:"Nachnahme (Demo)", telebirr:"Telebirr (Integration erforderlich)", bank:"Banküberweisung (Details folgen)",
+    footer:"LUMINA · ELEGANZ IN JEDER WAHL · PREISE IN ÄTHIOPISCHEM BIRR (ETB)",
+    shop:"ALLE PRODUKTE", collections:"KOLLEKTIONEN", story:"ÜBER UNS",
     bag:"TASCHE", search:"Produkte suchen...", add:"IN DIE TASCHE",
-    hero:"Ausgewählte Stücke. Stilvoller Alltag.",
+    hero:"Ausgewählte Stücke. Gehobener Alltag.",
     intro:"Entdecke Mode, Accessoires, Beauty, Technik und Wohnaccessoires.",
-    featured:"Ausgewählte Stücke", checkout:"ZUR KASSE GEHEN",
+    featured:"Ausgewählte Stücke", checkout:"ZUR KASSE",
     empty:"Deine Tasche ist derzeit leer.", remove:"Entfernen",
     subtotal:"Zwischensumme", delivery:"Lieferinformationen",
     name:"Vollständiger Name", phone:"Telefonnummer", city:"Stadt",
@@ -431,128 +466,222 @@ const translations = {
   }
 };
 
-let active = "All";
-let cart = JSON.parse(localStorage.getItem("luminaCart") || "{}");
-const money = n => "ETB " + Number(n).toLocaleString("en-US");
+let currentLang = "en";
+let activeCategory = "All";
+let cart = [];
+let favorites = [];
 
-function getLang() {
-  return document.getElementById("language-selector").value || "en";
+try {
+  cart = JSON.parse(localStorage.getItem("lumina_cart") || "[]");
+  favorites = JSON.parse(localStorage.getItem("lumina_favs") || "[]");
+} catch (e) {
+  cart = [];
+  favorites = [];
 }
 
-function getTranslatedCategory(cat, lang = getLang()) {
+function saveState() {
+  try {
+    localStorage.setItem("lumina_cart", JSON.stringify(cart));
+    localStorage.setItem("lumina_favs", JSON.stringify(favorites));
+  } catch (e) {}
+}
+
+function t() {
+  return translations[currentLang] || translations.en;
+}
+
+function formatETB(amount) {
+  return "ETB " + Number(amount).toLocaleString();
+}
+
+function getTranslatedCategory(cat) {
   const idx = categories.indexOf(cat);
-  const names = categoryTranslations[lang] || categoryTranslations.en;
-  return idx >= 0 ? (names[idx] || cat) : cat;
+  const list = categoryTranslations[currentLang] || categoryTranslations.en;
+  return idx >= 0 && list[idx] ? list[idx] : cat;
+}
+
+function setLanguage(lang) {
+  currentLang = translations[lang] ? lang : "en";
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+
+  const tr = t();
+  document.getElementById("announcement").textContent = tr.announcement;
+  document.getElementById("brand-sub").textContent = tr.brandSub;
+  document.getElementById("nav-shop").textContent = tr.shop;
+  document.getElementById("nav-collections").textContent = tr.collections;
+  document.getElementById("nav-story").textContent = tr.story;
+  document.getElementById("bag-label").textContent = tr.bag;
+  document.getElementById("hero-eyebrow").textContent = tr.heroEyebrow;
+  document.getElementById("hero-title").innerHTML = tr.hero.replace(". ", ".<br>");
+  document.getElementById("hero-intro").textContent = tr.intro;
+  document.getElementById("hero-cta").textContent = tr.heroCta;
+  document.getElementById("shop-eyebrow").textContent = tr.shopEyebrow;
+  document.getElementById("featured-title").textContent = tr.featured;
+  document.getElementById("search").placeholder = tr.search;
+  document.getElementById("about").textContent = tr.footer;
+
+  document.getElementById("bag-heading").textContent = tr.bagHeading;
+  document.getElementById("subtotal-label").textContent = tr.subtotal;
+  document.getElementById("cart-note").textContent = tr.cartNote;
+  document.getElementById("checkout-btn").textContent = tr.checkout;
+
+  document.getElementById("checkout-heading").textContent = tr.checkoutHeading;
+  document.getElementById("details-eyebrow").textContent = tr.detailsEyebrow;
+  document.getElementById("delivery-heading").textContent = tr.delivery;
+  document.getElementById("label-name").textContent = tr.name + " *";
+  document.getElementById("label-phone").textContent = tr.phone + " *";
+  document.getElementById("label-city").textContent = tr.city + " *";
+  document.getElementById("label-address").textContent = tr.address + " *";
+  document.getElementById("label-note").textContent = tr.note + " (optional)";
+  document.getElementById("payment-eyebrow").textContent = tr.payment;
+  document.getElementById("pay-cod").textContent = tr.cod;
+  document.getElementById("pay-telebirr").textContent = tr.telebirr;
+  document.getElementById("pay-bank").textContent = tr.bank;
+  document.getElementById("place-order-btn").textContent = tr.place;
+  document.getElementById("checkout-disclaimer").textContent = tr.disclaimer;
+  document.getElementById("summary-heading").textContent = tr.summaryHeading;
+  document.getElementById("thanks-eyebrow").textContent = tr.thanksEyebrow;
+  document.getElementById("thanks-heading").textContent = tr.thanks;
+  document.getElementById("continue-shopping-btn").textContent = tr.continueShopping;
+
+  renderFilters();
+  renderProducts();
+  renderCart();
 }
 
 function renderFilters() {
-  const lang = getLang();
-  const names = categoryTranslations[lang] || categoryTranslations.en;
-  document.getElementById("filters").innerHTML = categories.map((c, i) =>
-    `<button class="${active === c ? "active" : ""}" onclick="setCategory('${c}')">${names[i] || c}</button>`
-  ).join("");
+  const container = document.getElementById("filters");
+  container.innerHTML = categories.map(cat => {
+    const activeClass = cat === activeCategory ? "active" : "";
+    const countSuffix = cat === "Saved" ? ` (${favorites.length})` : "";
+    return `<button class="${activeClass}" onclick="selectCategory('${cat.replace(/'/g, "\\'")}')">${getTranslatedCategory(cat)}${countSuffix}</button>`;
+  }).join("");
 }
 
-function setCategory(c) {
-  active = c;
+function selectCategory(cat) {
+  activeCategory = cat;
+  renderFilters();
+  renderProducts();
+}
+
+function toggleFavorite(id, event) {
+  if (event) event.stopPropagation();
+  if (favorites.includes(id)) {
+    favorites = favorites.filter(f => f !== id);
+  } else {
+    favorites.push(id);
+  }
+  saveState();
   renderFilters();
   renderProducts();
 }
 
 function renderProducts() {
-  const lang = getLang();
-  const t = translations[lang] || translations.en;
-  const q = document.getElementById("search").value.trim().toLowerCase();
-  const list = products.filter(p => {
-    const matchesCat = active === "All" || p.cat === active;
-    const translatedCat = getTranslatedCategory(p.cat, lang).toLowerCase();
-    const matchesQuery = !q ||
-      p.name.toLowerCase().includes(q) ||
-      p.cat.toLowerCase().includes(q) ||
-      translatedCat.includes(q);
-    return matchesCat && matchesQuery;
+  const query = document.getElementById("search").value.trim().toLowerCase();
+  const sortBy = document.getElementById("sort-select").value;
+  const tr = t();
+
+  let filtered = products.filter(p => {
+    const matchesCat =
+      activeCategory === "All" ||
+      (activeCategory === "Saved" ? favorites.includes(p.id) : p.cat === activeCategory);
+    const matchesSearch =
+      !query ||
+      p.name.toLowerCase().includes(query) ||
+      p.cat.toLowerCase().includes(query);
+    return matchesCat && matchesSearch;
   });
 
-  document.getElementById("products").innerHTML = list.length
-    ? list.map(p => `
-        <article class="product">
-          <img src="${p.img}" alt="${p.name}" loading="lazy">
-          <div class="p-info">
-            <div class="category">${getTranslatedCategory(p.cat, lang)}</div>
-            <h3>${p.name}</h3>
-            <div class="price">${money(p.price)}</div>
-            <button class="add" onclick="addToCart(${p.id})">${t.add}</button>
-          </div>
-        </article>`).join("")
-    : `<div class="empty">${t.noProducts}</div>`;
-}
+  if (sortBy === "low") {
+    filtered = [...filtered].sort((a, b) => a.price - b.price);
+  } else if (sortBy === "high") {
+    filtered = [...filtered].sort((a, b) => b.price - a.price);
+  }
 
-function save() {
-  localStorage.setItem("luminaCart", JSON.stringify(cart));
-  updateCount();
-  renderCart();
-}
-
-function addToCart(id) {
-  cart[id] = (cart[id] || 0) + 1;
-  save();
-  openCart();
-}
-
-function changeQty(id, delta) {
-  cart[id] = (cart[id] || 0) + delta;
-  if (cart[id] <= 0) delete cart[id];
-  save();
-}
-
-function removeItem(id) {
-  delete cart[id];
-  save();
-}
-
-function updateCount() {
-  document.getElementById("bag-count").textContent = Object.values(cart).reduce((a, b) => a + b, 0);
-}
-
-function renderCart() {
-  const lang = getLang();
-  const t = translations[lang] || translations.en;
-  const entries = Object.entries(cart).filter(([id, qty]) => products.some(p => p.id === Number(id)) && qty > 0);
-  const el = document.getElementById("cart-items");
-
-  if (!entries.length) {
-    el.innerHTML = `<div class="cart-empty">${t.empty}<br>${t.emptySub}</div>`;
-    document.getElementById("subtotal").textContent = money(0);
+  const grid = document.getElementById("products");
+  if (!filtered.length) {
+    grid.innerHTML = `<div class="empty">${tr.noProducts}</div>`;
     return;
   }
 
-  let total = 0;
-  el.innerHTML = entries.map(([id, qty]) => {
-    const p = products.find(x => x.id === Number(id));
-    total += p.price * qty;
+  grid.innerHTML = filtered.map(p => {
+    const isFav = favorites.includes(p.id);
+    const safeName = p.name.replace(/'/g, "\\'");
     return `
-      <div class="cart-row">
-        <img src="${p.img}" alt="${p.name}">
-        <div>
-          <h4>${p.name}</h4>
-          <small>${money(p.price)}</small>
-          <div class="qty">
-            <button onclick="changeQty(${p.id},-1)">−</button>
-            <span>${qty}</span>
-            <button onclick="changeQty(${p.id},1)">+</button>
-          </div>
-          <button class="remove" onclick="removeItem(${p.id})">${t.remove}</button>
+      <article class="product">
+        <div class="product-media" onclick="openQuickView(${p.id})">
+          <img src="${p.img}" alt="${p.name}" loading="lazy" onerror="handleImgError(this, '${safeName}')">
+          <button class="fav-btn ${isFav ? "active" : ""}" onclick="toggleFavorite(${p.id}, event)" aria-label="Save product">
+            ${isFav ? "♥" : "♡"}
+          </button>
         </div>
-        <strong class="line-price">${money(p.price * qty)}</strong>
-      </div>`;
+        <div class="p-info">
+          <div class="category">${getTranslatedCategory(p.cat)}</div>
+          <h3 onclick="openQuickView(${p.id})">${p.name}</h3>
+          <div class="price">${formatETB(p.price)}</div>
+          <button class="add" onclick="addToCart(${p.id})">${tr.add}</button>
+        </div>
+      </article>
+    `;
   }).join("");
-  document.getElementById("subtotal").textContent = money(total);
+}
+
+function openQuickView(id) {
+  const p = products.find(item => item.id === id);
+  if (!p) return;
+  const tr = t();
+  const safeName = p.name.replace(/'/g, "\\'");
+  document.getElementById("qv-title").textContent = getTranslatedCategory(p.cat);
+  document.getElementById("quickview-body").innerHTML = `
+    <img src="${p.img}" alt="${p.name}" onerror="handleImgError(this, '${safeName}')">
+    <div>
+      <div class="category">${getTranslatedCategory(p.cat)}</div>
+      <h3>${p.name}</h3>
+      <div class="price" style="font-size:18px;margin-bottom:12px">${formatETB(p.price)}</div>
+      <p>${p.desc || ""}</p>
+      <button class="place-order" onclick="addToCart(${p.id}); closeQuickView();">${tr.add}</button>
+    </div>
+  `;
+  document.getElementById("quickview-modal").classList.add("show");
+}
+
+function closeQuickView() {
+  document.getElementById("quickview-modal").classList.remove("show");
+}
+
+function addToCart(id) {
+  const existing = cart.find(item => item.id === id);
+  if (existing) {
+    existing.qty += 1;
+  } else {
+    cart.push({ id, qty: 1 });
+  }
+  saveState();
+  renderCart();
+  openCart();
+}
+
+function updateQty(id, delta) {
+  const item = cart.find(i => i.id === id);
+  if (!item) return;
+  item.qty += delta;
+  if (item.qty <= 0) {
+    cart = cart.filter(i => i.id !== id);
+  }
+  saveState();
+  renderCart();
+}
+
+function removeItem(id) {
+  cart = cart.filter(i => i.id !== id);
+  saveState();
+  renderCart();
 }
 
 function openCart() {
   document.getElementById("overlay").classList.add("show");
   document.getElementById("drawer").classList.add("open");
-  renderCart();
 }
 
 function closeCart() {
@@ -560,34 +689,77 @@ function closeCart() {
   document.getElementById("drawer").classList.remove("open");
 }
 
-function demoCheckout() {
-  const count = Object.values(cart).reduce((a, b) => a + b, 0);
-  if (!count) {
-    alert(translations[getLang()].empty);
+function renderCart() {
+  const tr = t();
+  const container = document.getElementById("cart-items");
+  const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+  document.getElementById("bag-count").textContent = totalCount;
+
+  if (!cart.length) {
+    container.innerHTML = `<div class="cart-empty"><strong>${tr.empty}</strong><br>${tr.emptySub}</div>`;
+    document.getElementById("subtotal").textContent = formatETB(0);
+    document.getElementById("checkout-btn").disabled = true;
+    document.getElementById("checkout-btn").style.opacity = "0.5";
     return;
   }
-  renderCheckoutSummary();
-  document.getElementById("checkout-form").style.display = "grid";
-  document.getElementById("order-confirmation").classList.remove("show");
-  document.getElementById("checkout-content").style.display = "block";
-  document.getElementById("checkout-modal").classList.add("show");
-}
 
-function renderCheckoutSummary() {
-  const t = translations[getLang()] || translations.en;
-  const entries = Object.entries(cart).filter(([id, qty]) => products.some(p => p.id === Number(id)) && qty > 0);
-  let total = 0;
-  const rows = entries.map(([id, qty]) => {
-    const p = products.find(x => x.id === Number(id));
-    const line = p.price * qty;
-    total += line;
-    return `<div class="summary-item"><span>${p.name} × ${qty}</span><strong>${money(line)}</strong></div>`;
+  document.getElementById("checkout-btn").disabled = false;
+  document.getElementById("checkout-btn").style.opacity = "1";
+
+  let subtotal = 0;
+  container.innerHTML = cart.map(item => {
+    const product = products.find(p => p.id === item.id);
+    if (!product) return "";
+    const lineTotal = product.price * item.qty;
+    subtotal += lineTotal;
+    const safeName = product.name.replace(/'/g, "\\'");
+    return `
+      <div class="cart-row">
+        <img src="${product.img}" alt="${product.name}" onerror="handleImgError(this, '${safeName}')">
+        <div>
+          <h4>${product.name}</h4>
+          <small>${formatETB(product.price)}</small>
+          <div class="qty">
+            <button onclick="updateQty(${product.id}, -1)" aria-label="Decrease quantity">−</button>
+            <span>${item.qty}</span>
+            <button onclick="updateQty(${product.id}, 1)" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="remove" onclick="removeItem(${product.id})">${tr.remove}</button>
+        </div>
+        <div class="line-price"><strong>${formatETB(lineTotal)}</strong></div>
+      </div>
+    `;
   }).join("");
 
-  document.getElementById("checkout-summary").innerHTML =
-    rows +
-    `<div class="summary-total"><span>${t.subtotal}</span><strong>${money(total)}</strong></div>` +
-    `<p class="checkout-disclaimer">${t.deliveryNote}</p>`;
+  document.getElementById("subtotal").textContent = formatETB(subtotal);
+}
+
+function renderSummary() {
+  const tr = t();
+  const box = document.getElementById("checkout-summary");
+  let subtotal = 0;
+  const rows = cart.map(item => {
+    const product = products.find(p => p.id === item.id);
+    if (!product) return "";
+    const lineTotal = product.price * item.qty;
+    subtotal += lineTotal;
+    return `<div class="summary-item"><span>${product.name} × ${item.qty}</span><strong>${formatETB(lineTotal)}</strong></div>`;
+  }).join("");
+
+  box.innerHTML = `
+    ${rows}
+    <div class="summary-total"><strong>${tr.subtotal}</strong><strong>${formatETB(subtotal)}</strong></div>
+    <p class="note" style="margin-top:12px">${tr.deliveryNote}</p>
+  `;
+}
+
+function demoCheckout() {
+  if (!cart.length) return;
+  closeCart();
+  renderSummary();
+  document.getElementById("checkout-content").style.display = "block";
+  document.getElementById("order-confirmation").classList.remove("show");
+  document.getElementById("checkout-modal").classList.add("show");
 }
 
 function closeCheckout() {
@@ -596,90 +768,19 @@ function closeCheckout() {
 
 function submitOrder(event) {
   event.preventDefault();
-  if (!Object.values(cart).some(q => q > 0)) {
-    alert(translations[getLang()].empty);
-    closeCheckout();
-    return;
-  }
-  const form = document.getElementById("checkout-form");
-  if (!form.reportValidity()) return;
-  const name = document.getElementById("customer-name").value.trim();
-  document.getElementById("confirmation-message").textContent =
-    `Thank you, ${name}. This is a checkout demonstration only. Your details were not sent, no order was created, and no payment was taken.`;
   document.getElementById("checkout-content").style.display = "none";
   document.getElementById("order-confirmation").classList.add("show");
 }
 
 function finishDemoOrder() {
+  cart = [];
+  saveState();
+  document.getElementById("checkout-form").reset();
   closeCheckout();
-  document.getElementById("order-confirmation").classList.remove("show");
-  document.getElementById("checkout-content").style.display = "block";
-}
-
-const languageSelector = document.getElementById("language-selector");
-
-function changeLanguage(lang) {
-  const t = translations[lang] || translations.en;
-
-  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-  document.documentElement.lang = lang;
-
-  document.getElementById("announcement").textContent = t.announcement;
-  document.getElementById("brand-sub").textContent = t.brandSub;
-
-  document.querySelectorAll(".nav a").forEach((link, i) => {
-    link.textContent = [t.shop, t.collections, t.story][i];
-  });
-
-  document.querySelector(".cart-btn").childNodes[0].textContent = t.bag + " ";
-  document.getElementById("search").placeholder = t.search;
-
-  document.getElementById("hero-eyebrow").textContent = t.heroEyebrow;
-  document.querySelector(".hero h1").textContent = t.hero;
-  document.querySelector(".hero p").textContent = t.intro;
-  document.getElementById("hero-cta").textContent = t.heroCta;
-
-  document.getElementById("shop-eyebrow").textContent = t.shopEyebrow;
-  document.querySelector(".section-head h2").textContent = t.featured;
-
-  document.getElementById("bag-heading").textContent = t.bagHeading;
-  document.getElementById("subtotal-label").textContent = t.subtotal;
-  document.getElementById("cart-note").textContent = t.cartNote;
-  document.getElementById("checkout-btn").textContent = t.checkout;
-
-  document.getElementById("checkout-heading").textContent = t.checkoutHeading;
-  document.getElementById("details-eyebrow").textContent = t.detailsEyebrow;
-  document.getElementById("delivery-heading").textContent = t.delivery;
-  document.getElementById("label-name").textContent = t.name + " *";
-  document.getElementById("label-phone").textContent = t.phone + " *";
-  document.getElementById("label-city").textContent = t.city + " *";
-  document.getElementById("label-address").textContent = t.address + " *";
-  document.getElementById("label-note").textContent = t.note;
-  document.getElementById("payment-eyebrow").textContent = t.paymentEyebrow;
-  document.getElementById("pay-cod").textContent = t.cod;
-  document.getElementById("pay-telebirr").textContent = t.telebirr;
-  document.getElementById("pay-bank").textContent = t.bank;
-  document.getElementById("place-order-btn").textContent = t.place;
-  document.getElementById("checkout-disclaimer").textContent = t.disclaimer;
-  document.getElementById("summary-heading").textContent = t.summaryHeading;
-  document.getElementById("thanks-eyebrow").textContent = t.thanksEyebrow;
-  document.getElementById("thanks-heading").textContent = t.thanks;
-  document.getElementById("continue-shopping-btn").textContent = t.continueShopping;
-
-  document.getElementById("about").textContent = t.footer;
-
-  renderFilters();
-  renderProducts();
   renderCart();
-  if (document.getElementById("checkout-modal").classList.contains("show")) {
-    renderCheckoutSummary();
-  }
 }
 
-languageSelector.addEventListener("change", e => changeLanguage(e.target.value));
-
-changeLanguage(languageSelector.value);
-updateCount();
+setLanguage("en");
 </script>
 </body>
 </html>
